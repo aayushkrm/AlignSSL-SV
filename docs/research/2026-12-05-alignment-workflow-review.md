@@ -30,3 +30,13 @@ recording. Job `1655260` was already running setup while the review occurred;
 its submitted script and resulting artifacts must be identified and checked,
 not assumed to match later edited files. The author was asked to correct the
 workflow and preserve the running job and logs. A fresh review is required.
+
+## Setup submission provenance check
+
+While job `1655260` was still running, `scontrol write batch_script 1655260 -`
+returned a script whose SHA-256 was
+`968097b2310bfa33253cd514c3cb3c6bbea0d5a28757d70ebc6286292855b8e0`.
+The locally retained initial setup script and the author's submission receipt
+record the same digest. This checks the scheduler-stored script bytes; it does
+not establish that setup artifacts or dependent executable libraries are
+valid. The independent review blockers still apply before alignment.
