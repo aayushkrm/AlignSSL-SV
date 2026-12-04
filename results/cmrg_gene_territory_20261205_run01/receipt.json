@@ -1,0 +1,170 @@
+{
+  "analysis": "final_cmrg_gene_territory_v2",
+  "protocol": {
+    "path": "docs/research/2026-11-22-cmrg-search-territory-protocol.md",
+    "sha256": "4dbda6472abb26f8bdbabfc5a7e5ca43d96f5e2e9b0e9fb4aa53fc587ab46143"
+  },
+  "script": {
+    "path": "analysis/prepare_cmrg_gene_territory_v2.py",
+    "sha256": "8c2245a5418ab9ffc27981a283d6131095219b313e49bc521ac6eb5e77d59185"
+  },
+  "inputs": {
+    "roster": {
+      "path": "results/cmrg_gene_roster_20261122_run01/genes.tsv",
+      "sha256": "13419ef5a604010b35ded0a2ba4cff99f1fb91c5b210636ab40f637849349951"
+    },
+    "roster_receipt": {
+      "path": "results/cmrg_gene_roster_20261122_run01/receipt.json",
+      "sha256": "8e0a4af007d10137a80a5fc6b7e044d4233d5c1580c6de185c70c972c167f1ac"
+    },
+    "prior_exact_name_receipt": {
+      "path": "results/cmrg_gene_territory_20261122_run01/receipt.json",
+      "sha256": "69993661c293e9636917d66bc8d659bb13953732a0522776a96418c46af0d65c"
+    },
+    "prior_exact_name_script": {
+      "path": "analysis/prepare_cmrg_gene_territory.py",
+      "sha256": "4e6198b3004c044a868d00aa15e25cda00c09dff341f195f0d1f4b9e4d8af458"
+    },
+    "prior_exact_name_beds": {
+      "territory_provisional.bed": "1adf5f08c075382d30f3260bab22dc1884c9dd93cab5a26b0032fa28debf0f33",
+      "matched_genes.bed": "4fc354833e4527b287ab4eabbe0fc3697b036c7bd119ff93e0e17b7c4e64c697"
+    },
+    "gene_history_receipt": {
+      "path": "results/cmrg_gene_history_20261122_run01/receipt.json",
+      "sha256": "ff5106c3363c95f8f4c83aa828b47357334b1ee064d72a42ba79e8a7698b0d31"
+    },
+    "gene_history_script": {
+      "path": "analysis/check_cmrg_gene_history.py",
+      "sha256": "1dccff34d79604ef21f047d04a91dfd82ea777bcae212986938a82392b54c997"
+    },
+    "sources": {
+      "gencode": {
+        "path": "gencode.v46.annotation.gtf.gz",
+        "url": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_46/gencode.v46.annotation.gtf.gz",
+        "bytes": 51006804,
+        "hashes": {
+          "md5": "68070e3c87f6a0e70af6e4ff4d55f61c",
+          "sha256": "82b0e52bc4956486528152e3850660b3c41767ab103d87949e41d38f92ef8b38"
+        },
+        "verified_hashes": {
+          "md5": "68070e3c87f6a0e70af6e4ff4d55f61c",
+          "sha256": "82b0e52bc4956486528152e3850660b3c41767ab103d87949e41d38f92ef8b38"
+        }
+      },
+      "reference_index": {
+        "path": "Homo_sapiens_assembly38.fasta.fai",
+        "url": "https://storage.googleapis.com/gcp-public-data--broad-references/hg38/v0/Homo_sapiens_assembly38.fasta.fai",
+        "bytes": 160928,
+        "hashes": {
+          "sha256": "edefd93c489dc1baefad312f40388089f8db5cf6dcc3ba0955669ead274e8b6b"
+        },
+        "verified_hashes": {
+          "sha256": "edefd93c489dc1baefad312f40388089f8db5cf6dcc3ba0955669ead274e8b6b"
+        }
+      }
+    }
+  },
+  "coordinates": {
+    "reference": "GRCh38/hg38",
+    "feature": "GENCODE v46 autosomal gene",
+    "input_gtf": "1-based inclusive",
+    "output_bed": "0-based half-open",
+    "padding_each_side_bp": 2000,
+    "chromosome_bounds_source": "Homo_sapiens_assembly38.fasta.fai"
+  },
+  "counts": {
+    "roster_names": 395,
+    "exact_name_placed": 382,
+    "history_resolved": 8,
+    "placed_total": 390,
+    "unplaced_total": 5,
+    "unplaced_names": [
+      "CCL3L1",
+      "CCL4L1",
+      "GSTT1",
+      "PRSS3P2",
+      "TAS2R45"
+    ],
+    "individual_intervals": 390,
+    "union_intervals": 375,
+    "union_bases": 24166203
+  },
+  "resolution_map": [
+    {
+      "roster_name": "CIRH1A",
+      "annotation_symbol": "UTP4",
+      "ensembl_gene_id": "ENSG00000141076.18",
+      "method": "HGNC_previous_symbol_id"
+    },
+    {
+      "roster_name": "CYP2G1P",
+      "annotation_symbol": "CYP2G1P",
+      "ensembl_gene_id": "ENSG00000130612.17",
+      "method": "HGNC_current_symbol_id"
+    },
+    {
+      "roster_name": "DYX1C1",
+      "annotation_symbol": "DNAAF4",
+      "ensembl_gene_id": "ENSG00000256061.7",
+      "method": "HGNC_previous_symbol_id"
+    },
+    {
+      "roster_name": "HEATR2",
+      "annotation_symbol": "DNAAF5",
+      "ensembl_gene_id": "ENSG00000164818.16",
+      "method": "HGNC_previous_symbol_id"
+    },
+    {
+      "roster_name": "TCEB3C",
+      "annotation_symbol": "ELOA3P",
+      "ensembl_gene_id": "ENSG00000288631.1",
+      "method": "HGNC_previous_symbol_id"
+    },
+    {
+      "roster_name": "TMEM5",
+      "annotation_symbol": "RXYLT1",
+      "ensembl_gene_id": "ENSG00000118600.13",
+      "method": "HGNC_previous_symbol_id"
+    },
+    {
+      "roster_name": "TMEM8A",
+      "annotation_symbol": "PGAP6",
+      "ensembl_gene_id": "ENSG00000129925.11",
+      "method": "HGNC_previous_symbol_id"
+    },
+    {
+      "roster_name": "TTC37",
+      "annotation_symbol": "SKIC3",
+      "ensembl_gene_id": "ENSG00000198677.13",
+      "method": "HGNC_previous_symbol_id"
+    }
+  ],
+  "outputs": {
+    "gene_intervals.bed": {
+      "sha256": "0438e84aa6082b2309a08f754335580e42162c6463f9adc6cde0d443d529416b",
+      "bytes": 25619
+    },
+    "territory.bed": {
+      "sha256": "96e3d603e3eb73d8fcb69f8738d0fdfde233e522cd9085316edf1d42c51a12dc",
+      "bytes": 8827
+    },
+    "unplaced.tsv": {
+      "sha256": "170fa6b171bb2f51318421e47a6e724db288f97710384d8696cde3409ea9bc11",
+      "bytes": 713
+    },
+    "README.md": {
+      "sha256": "9b93fb914339a197d59e3a5a0563ae12cfbe6ea414d4899e28e21f47a229e412",
+      "bytes": 2268
+    },
+    "validation.json": {
+      "sha256": "ecb02b2a1c924a54d9b5de0a628f6126616e1ced4d6d0548dea28884cc42e9bd",
+      "bytes": 4215
+    }
+  },
+  "validation": {
+    "path": "validation.json",
+    "status": "passed",
+    "checks_passed": 15,
+    "checks_failed": 0
+  }
+}

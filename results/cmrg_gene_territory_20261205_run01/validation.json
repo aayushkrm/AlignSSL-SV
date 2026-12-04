@@ -1,0 +1,152 @@
+{
+  "status": "passed",
+  "checks_passed": 15,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "check": "roster hash",
+      "passed": true,
+      "evidence": {
+        "sha256": "13419ef5a604010b35ded0a2ba4cff99f1fb91c5b210636ab40f637849349951",
+        "expected": "13419ef5a604010b35ded0a2ba4cff99f1fb91c5b210636ab40f637849349951"
+      }
+    },
+    {
+      "check": "frozen exact-name receipt link",
+      "passed": true,
+      "evidence": {
+        "sha256": "69993661c293e9636917d66bc8d659bb13953732a0522776a96418c46af0d65c",
+        "history_expected": "69993661c293e9636917d66bc8d659bb13953732a0522776a96418c46af0d65c"
+      }
+    },
+    {
+      "check": "prior exact-name analysis script hash",
+      "passed": true,
+      "evidence": {
+        "sha256": "4e6198b3004c044a868d00aa15e25cda00c09dff341f195f0d1f4b9e4d8af458",
+        "expected": "4e6198b3004c044a868d00aa15e25cda00c09dff341f195f0d1f4b9e4d8af458"
+      }
+    },
+    {
+      "check": "prior gene-history analysis script hash",
+      "passed": true,
+      "evidence": {
+        "sha256": "1dccff34d79604ef21f047d04a91dfd82ea777bcae212986938a82392b54c997",
+        "expected": "1dccff34d79604ef21f047d04a91dfd82ea777bcae212986938a82392b54c997"
+      }
+    },
+    {
+      "check": "pinned protocol is present",
+      "passed": true,
+      "evidence": {
+        "path": "/Users/akm/aayushkrm-AlignSSL/repo/docs/research/2026-11-22-cmrg-search-territory-protocol.md",
+        "sha256": "4dbda6472abb26f8bdbabfc5a7e5ca43d96f5e2e9b0e9fb4aa53fc587ab46143"
+      }
+    },
+    {
+      "check": "pinned GENCODE source hash",
+      "passed": true,
+      "evidence": {
+        "md5": "68070e3c87f6a0e70af6e4ff4d55f61c",
+        "sha256": "82b0e52bc4956486528152e3850660b3c41767ab103d87949e41d38f92ef8b38"
+      }
+    },
+    {
+      "check": "pinned reference-index hash",
+      "passed": true,
+      "evidence": {
+        "sha256": "edefd93c489dc1baefad312f40388089f8db5cf6dcc3ba0955669ead274e8b6b"
+      }
+    },
+    {
+      "check": "preserved prior artifact hash: territory_provisional.bed",
+      "passed": true,
+      "evidence": {
+        "sha256": "1adf5f08c075382d30f3260bab22dc1884c9dd93cab5a26b0032fa28debf0f33",
+        "expected": "1adf5f08c075382d30f3260bab22dc1884c9dd93cab5a26b0032fa28debf0f33"
+      }
+    },
+    {
+      "check": "preserved prior artifact hash: matched_genes.bed",
+      "passed": true,
+      "evidence": {
+        "sha256": "4fc354833e4527b287ab4eabbe0fc3697b036c7bd119ff93e0e17b7c4e64c697",
+        "expected": "4fc354833e4527b287ab4eabbe0fc3697b036c7bd119ff93e0e17b7c4e64c697"
+      }
+    },
+    {
+      "check": "all 395 exact-name calls and coordinates reproduce",
+      "passed": true,
+      "evidence": {
+        "placed": 382,
+        "no_match": 12,
+        "multi_match": 1,
+        "source": "82b0e52bc4956486528152e3850660b3c41767ab103d87949e41d38f92ef8b38"
+      }
+    },
+    {
+      "check": "eight history mappings satisfy HGNC and GENCODE rules",
+      "passed": true,
+      "evidence": {
+        "resolved": [
+          "CIRH1A",
+          "CYP2G1P",
+          "DYX1C1",
+          "HEATR2",
+          "TCEB3C",
+          "TMEM5",
+          "TMEM8A",
+          "TTC37"
+        ],
+        "unplaced": [
+          "CCL3L1",
+          "CCL4L1",
+          "GSTT1",
+          "PRSS3P2",
+          "TAS2R45"
+        ]
+      }
+    },
+    {
+      "check": "final placement count",
+      "passed": true,
+      "evidence": {
+        "exact_name": 382,
+        "history_resolved": 8,
+        "total": 390
+      }
+    },
+    {
+      "check": "unplaced roster names",
+      "passed": true,
+      "evidence": {
+        "names": [
+          "CCL3L1",
+          "CCL4L1",
+          "GSTT1",
+          "PRSS3P2",
+          "TAS2R45"
+        ],
+        "count": 5
+      }
+    },
+    {
+      "check": "0-based half-open padded coordinate bounds",
+      "passed": true,
+      "evidence": {
+        "checked_gene_intervals": 390,
+        "padding_bp": 2000,
+        "clipped_to_fai": true
+      }
+    },
+    {
+      "check": "union reproduces individual intervals",
+      "passed": true,
+      "evidence": {
+        "individual_intervals": 390,
+        "union_intervals": 375,
+        "union_bases": 24166203
+      }
+    }
+  ]
+}

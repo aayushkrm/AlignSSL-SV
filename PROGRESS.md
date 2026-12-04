@@ -13,12 +13,15 @@ historical SSL study and its negative result. Maps to the Phase 0–5 plan in
 
 The interrupted HGNC history check completed before the session ended. Its
 [receipt and limitations](results/cmrg_gene_history_20261122_run01/) resolve
-eight of 13 initially unresolved symbols; five remain unplaced. The pilot
-territory remains provisional until a new BED is generated and frozen. No
-new biological result or caller comparison follows from this annotation check.
+eight of 13 initially unresolved symbols; five remain unplaced. The [updated territory](results/cmrg_gene_territory_20261205_run01/)
+places 390 names in 375 merged intervals spanning 24,166,203 bp. Its six
+outputs reproduced byte-for-byte in an independent local rerun. No biological
+result or caller comparison follows from this annotation check.
 An [independent reviewer](docs/research/2026-12-05-independent-pilot-review.md)
 recommends a bounded Manta diagnostic before any full scan. A [cluster check](docs/research/2026-12-05-cluster-check.md) found an empty
-account queue and an unresolved BAM reference. Literature review is in progress.
+account queue and an unresolved BAM reference. A [high-impact design review](docs/research/2026-12-05-manta-headroom-design.md)
+clarifies the upper-bound stop rule and shows why the old 84 count is not the
+final denominator. Literature review is in progress.
 
 ## 2026-09-22 research restart
 
