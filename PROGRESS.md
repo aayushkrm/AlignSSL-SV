@@ -25,6 +25,15 @@ final denominator. A [literature update](docs/research/2026-12-05-short-read-lit
 identifies SCARD as an additional short-read comparator to assess if the
 initial headroom test warrants a wider comparison.
 
+### Evaluator primitives — 2026-12-05
+
+Synthetic deletion eligibility primitives now cover repeat shifts, interval
+boundaries and unknown reference edges. An independent reviewer identified
+cropped-window false negatives and a completeness-contract problem. The
+revised code and [review record](docs/research/2026-12-05-evaluator-primitive-review.md)
+retain conservative unknowns and passed 23 tests plus six subtests. These
+primitives do not parse VCF, establish truth presence, or score callers.
+
 ### Data staging — 2026-12-05 cluster time
 
 The dedicated `/scratch/igorno-alignssl-del-pilot` workspace expires

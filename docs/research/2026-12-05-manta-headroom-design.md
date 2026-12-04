@@ -29,7 +29,9 @@ together: a simple 50–2,000-bp zero-insertion deletion; a cut in a pinned GIAB
 v3.6 tandem-repeat or segmental-duplication track; and the deletion plus
 200-bp flanks inside **each** benchmark mask. Establish alternate allele
 presence in both HG002 releases. Repeat shifts must be considered before
-these tests. Keep plausible one-source, mask-edge and complex cases in the
+these tests. For this diagnostic, a cut `c` is in a track interval `[start, end)`
+when `start <= c < end`; see the [evaluator primitive review](2026-12-05-evaluator-primitive-review.md).
+Keep plausible one-source, mask-edge and complex cases in the
 upper-bound accounting, rather than silently treating them as absent biology.
 The 84 shared deletions from the earlier crosswalk are a descriptive count,
 not this denominator: that code excludes exactly 50 bp, does not verify REF

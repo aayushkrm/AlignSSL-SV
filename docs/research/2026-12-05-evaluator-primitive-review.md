@@ -20,3 +20,16 @@ enumeration with a brute-force alternate-sequence oracle on 5,000 random
 canonical reference strings. This check covers shift equivalence, not VCF
 parsing, genotypes, truth presence, sample independence or full benchmarking.
 The code author was asked to address the findings before integration.
+
+## Recheck
+
+The author made reference-edge completeness explicit, preprocessed tracks,
+and added the reviewer's cropped-window examples. A first recheck found a
+remaining false negative when window-local empty annotations were treated as
+globally empty. A further recheck found that the whole-contig annotation
+contract could not represent negative window-relative coordinates. The final
+revision rejects `annotations_complete=True` unless both contig edges are
+complete; the cropped-window example remains unknown. The reviewer accepted
+the revised primitives for this synthetic-only scope, with conservative
+unknowns that can inflate the upper bound. The final local run passed 23 tests
+and six subtests. No real truth or caller data was read by these tests.
