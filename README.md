@@ -16,8 +16,8 @@ gate is a Manta emitted-candidate headroom diagnostic, subject to validated
 inputs, controls and matching. The [research decision](https://github.com/aayushkrm/AlignSSL-SV/blob/research/genotype-confidence-contracts-20261001/docs/research/2026-12-05-manta-headroom-design.md)
 describes its stop rule and limits. The fixed [gene territory](https://github.com/aayushkrm/AlignSSL-SV/tree/research/genotype-confidence-contracts-20261001/results/cmrg_gene_territory_20261205_run01)
 places 390 of 395 roster names; five remain unplaced. Pinned public NovaSeq
-FASTQs are being staged on the cluster with checksum verification. No new
-caller result is available. See [PROGRESS.md](https://github.com/aayushkrm/AlignSSL-SV/blob/research/genotype-confidence-contracts-20261001/PROGRESS.md)
+FASTQs have been staged on the cluster and checked against publisher CRC32C
+values. No new caller result is available. See [PROGRESS.md](https://github.com/aayushkrm/AlignSSL-SV/blob/research/genotype-confidence-contracts-20261001/PROGRESS.md)
 for current jobs and research records.
 
 Latest research check (2026-11-22 UTC): a public CloneSeq-SV table audit found
@@ -42,7 +42,7 @@ A separate [input check](https://github.com/aayushkrm/AlignSSL-SV/tree/research/
 verified indexed access to a public HG002 30× NovaSeq GRCh38 BAM. It provides
 one input for testing whether blind proposals recover supported SVs beyond
 existing callers and catalogs. Exact mapping-reference provenance remains
-unverified; a fresh alignment from pinned FASTQs is being prepared.
+unverified; a fresh alignment from the staged FASTQs is being prepared.
 
 Earlier interoperability review (2026-11-05 UTC): a case-only change to BND mate-contig names in
 one public COLO829 file changes native comparator output. The independent
