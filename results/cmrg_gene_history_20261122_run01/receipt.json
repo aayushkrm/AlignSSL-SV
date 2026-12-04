@@ -1,0 +1,531 @@
+{
+  "protocol_commit": "49da3b4",
+  "initial_receipt_sha256": "69993661c293e9636917d66bc8d659bb13953732a0522776a96418c46af0d65c",
+  "script_sha256": "1dccff34d79604ef21f047d04a91dfd82ea777bcae212986938a82392b54c997",
+  "counts": {
+    "unresolved": 5,
+    "resolved": 8
+  },
+  "items": [
+    {
+      "gene": "CCL3L1",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/CCL3L1",
+        "sha256": "1eb5ade0d55f0aca58b400be765f8e4171c63a39091bb600fe4b2cc2964a9bb5",
+        "records": [
+          {
+            "symbol": "CCL3L1",
+            "hgnc_id": "HGNC:10628",
+            "status": "Approved",
+            "prev_symbol": [
+              "D17S1718",
+              "SCYA3L",
+              "SCYA3L1"
+            ],
+            "ensembl_gene_id": "ENSG00000277768"
+          }
+        ]
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/CCL3L1",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "qualifying_approved_records": [],
+      "gencode_matches": [],
+      "status": "unresolved"
+    },
+    {
+      "gene": "CCL4L1",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/CCL4L1",
+        "sha256": "1c156d680ceb4fbba8caa8e08c041b0cae019164d123f7f0309959754b987b30",
+        "records": [
+          {
+            "symbol": "CCL4L1",
+            "hgnc_id": "HGNC:10631",
+            "status": "Approved",
+            "prev_symbol": [
+              "SCYA4L",
+              "CCL4L"
+            ],
+            "ensembl_gene_id": "ENSG00000282604"
+          }
+        ]
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/CCL4L1",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "qualifying_approved_records": [],
+      "gencode_matches": [],
+      "status": "unresolved"
+    },
+    {
+      "gene": "CIRH1A",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/CIRH1A",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/CIRH1A",
+        "sha256": "53f7924496eca19240c653218036a1dbefbe8b66cc81c7ecb655b72886a33934",
+        "records": [
+          {
+            "symbol": "UTP4",
+            "hgnc_id": "HGNC:1983",
+            "status": "Approved",
+            "prev_symbol": [
+              "CIRH1A"
+            ],
+            "ensembl_gene_id": "ENSG00000141076"
+          }
+        ]
+      },
+      "qualifying_approved_records": [
+        {
+          "symbol": "UTP4",
+          "hgnc_id": "HGNC:1983",
+          "status": "Approved",
+          "prev_symbol": [
+            "CIRH1A"
+          ],
+          "ensembl_gene_id": "ENSG00000141076"
+        }
+      ],
+      "gencode_matches": [
+        [
+          "ENSG00000141076.18",
+          "chr16",
+          69131290,
+          69231130
+        ]
+      ],
+      "status": "resolved"
+    },
+    {
+      "gene": "CYP2G1P",
+      "initial_status": "multi_match",
+      "initial_matches": [
+        [
+          "ENSG00000130612.17",
+          "chr19",
+          40891218,
+          40900155
+        ],
+        [
+          "ENSG00000290611.1",
+          "chr19",
+          40890825,
+          40912357
+        ]
+      ],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/CYP2G1P",
+        "sha256": "704164ccf4a4e94c66faf84151656ae1c0f240bd1cfaea0a32b3da21d20ef571",
+        "records": [
+          {
+            "symbol": "CYP2G1P",
+            "hgnc_id": "HGNC:2633",
+            "status": "Approved",
+            "prev_symbol": [
+              "CYP2G1"
+            ],
+            "ensembl_gene_id": "ENSG00000130612"
+          }
+        ]
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/CYP2G1P",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "qualifying_approved_records": [
+        {
+          "symbol": "CYP2G1P",
+          "hgnc_id": "HGNC:2633",
+          "status": "Approved",
+          "prev_symbol": [
+            "CYP2G1"
+          ],
+          "ensembl_gene_id": "ENSG00000130612"
+        }
+      ],
+      "gencode_matches": [
+        [
+          "ENSG00000130612.17",
+          "chr19",
+          40891218,
+          40900155
+        ]
+      ],
+      "status": "resolved"
+    },
+    {
+      "gene": "DYX1C1",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/DYX1C1",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/DYX1C1",
+        "sha256": "c8276e984a3646aa9d7274a4a043ec80811ed03e7fe72e54d540eba2284ac12f",
+        "records": [
+          {
+            "symbol": "DNAAF4",
+            "hgnc_id": "HGNC:21493",
+            "status": "Approved",
+            "prev_symbol": [
+              "DYX1C1"
+            ],
+            "ensembl_gene_id": "ENSG00000256061"
+          }
+        ]
+      },
+      "qualifying_approved_records": [
+        {
+          "symbol": "DNAAF4",
+          "hgnc_id": "HGNC:21493",
+          "status": "Approved",
+          "prev_symbol": [
+            "DYX1C1"
+          ],
+          "ensembl_gene_id": "ENSG00000256061"
+        }
+      ],
+      "gencode_matches": [
+        [
+          "ENSG00000256061.7",
+          "chr15",
+          55410524,
+          55508234
+        ]
+      ],
+      "status": "resolved"
+    },
+    {
+      "gene": "GSTT1",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/GSTT1",
+        "sha256": "d6942fa045484550372b78db8f0adb2c6d00402680d206ec5d228c67a47fefd2",
+        "records": [
+          {
+            "symbol": "GSTT1",
+            "hgnc_id": "HGNC:4641",
+            "status": "Approved",
+            "prev_symbol": null,
+            "ensembl_gene_id": "ENSG00000277656"
+          }
+        ]
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/GSTT1",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "qualifying_approved_records": [],
+      "gencode_matches": [],
+      "status": "unresolved"
+    },
+    {
+      "gene": "HEATR2",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/HEATR2",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/HEATR2",
+        "sha256": "b1693981c32d1b64ba16c634a758226a781b14a9d4d67bd960a378c1524dfa9d",
+        "records": [
+          {
+            "symbol": "DNAAF5",
+            "hgnc_id": "HGNC:26013",
+            "status": "Approved",
+            "prev_symbol": [
+              "HEATR2"
+            ],
+            "ensembl_gene_id": "ENSG00000164818"
+          }
+        ]
+      },
+      "qualifying_approved_records": [
+        {
+          "symbol": "DNAAF5",
+          "hgnc_id": "HGNC:26013",
+          "status": "Approved",
+          "prev_symbol": [
+            "HEATR2"
+          ],
+          "ensembl_gene_id": "ENSG00000164818"
+        }
+      ],
+      "gencode_matches": [
+        [
+          "ENSG00000164818.16",
+          "chr7",
+          726698,
+          786475
+        ]
+      ],
+      "status": "resolved"
+    },
+    {
+      "gene": "PRSS3P2",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/PRSS3P2",
+        "sha256": "2a9927ceade56a11902763d7c682d2399c2fb2d0eb6d96624ab0c4df261252af",
+        "records": [
+          {
+            "symbol": "PRSS3P2",
+            "hgnc_id": "HGNC:43788",
+            "status": "Approved",
+            "prev_symbol": null,
+            "ensembl_gene_id": "ENSG00000282667"
+          }
+        ]
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/PRSS3P2",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "qualifying_approved_records": [],
+      "gencode_matches": [],
+      "status": "unresolved"
+    },
+    {
+      "gene": "TAS2R45",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/TAS2R45",
+        "sha256": "df114996e1688486af96cfe92e61af560ef630e1263c5574023911458a3baf48",
+        "records": [
+          {
+            "symbol": "TAS2R45",
+            "hgnc_id": "HGNC:18876",
+            "status": "Approved",
+            "prev_symbol": [
+              "GPR59"
+            ],
+            "ensembl_gene_id": "ENSG00000261936"
+          }
+        ]
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/TAS2R45",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "qualifying_approved_records": [],
+      "gencode_matches": [],
+      "status": "unresolved"
+    },
+    {
+      "gene": "TCEB3C",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/TCEB3C",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/TCEB3C",
+        "sha256": "a29f14c509296366ad4433172aa8409218f2c18f34121e1b0f8aba3c5abd3c3b",
+        "records": [
+          {
+            "symbol": "ELOA3P",
+            "hgnc_id": "HGNC:24617",
+            "status": "Approved",
+            "prev_symbol": [
+              "TCEB3C",
+              "ELOA3"
+            ],
+            "ensembl_gene_id": "ENSG00000288631"
+          }
+        ]
+      },
+      "qualifying_approved_records": [
+        {
+          "symbol": "ELOA3P",
+          "hgnc_id": "HGNC:24617",
+          "status": "Approved",
+          "prev_symbol": [
+            "TCEB3C",
+            "ELOA3"
+          ],
+          "ensembl_gene_id": "ENSG00000288631"
+        }
+      ],
+      "gencode_matches": [
+        [
+          "ENSG00000288631.1",
+          "chr18",
+          47028201,
+          47029842
+        ]
+      ],
+      "status": "resolved"
+    },
+    {
+      "gene": "TMEM5",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/TMEM5",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/TMEM5",
+        "sha256": "0f180c3dd8cfa56894bbef60e66df36a18e6c3dde2b8e5fd6706f2350039429a",
+        "records": [
+          {
+            "symbol": "RXYLT1",
+            "hgnc_id": "HGNC:13530",
+            "status": "Approved",
+            "prev_symbol": [
+              "TMEM5"
+            ],
+            "ensembl_gene_id": "ENSG00000118600"
+          }
+        ]
+      },
+      "qualifying_approved_records": [
+        {
+          "symbol": "RXYLT1",
+          "hgnc_id": "HGNC:13530",
+          "status": "Approved",
+          "prev_symbol": [
+            "TMEM5"
+          ],
+          "ensembl_gene_id": "ENSG00000118600"
+        }
+      ],
+      "gencode_matches": [
+        [
+          "ENSG00000118600.13",
+          "chr12",
+          63779832,
+          63809792
+        ]
+      ],
+      "status": "resolved"
+    },
+    {
+      "gene": "TMEM8A",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/TMEM8A",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/TMEM8A",
+        "sha256": "27933aff0d0ad7232256ade6a05786187f9468c4b3b146347ebe3cbf077ac6fa",
+        "records": [
+          {
+            "symbol": "PGAP6",
+            "hgnc_id": "HGNC:17205",
+            "status": "Approved",
+            "prev_symbol": [
+              "TMEM6",
+              "TMEM8",
+              "TMEM8A"
+            ],
+            "ensembl_gene_id": "ENSG00000129925"
+          }
+        ]
+      },
+      "qualifying_approved_records": [
+        {
+          "symbol": "PGAP6",
+          "hgnc_id": "HGNC:17205",
+          "status": "Approved",
+          "prev_symbol": [
+            "TMEM6",
+            "TMEM8",
+            "TMEM8A"
+          ],
+          "ensembl_gene_id": "ENSG00000129925"
+        }
+      ],
+      "gencode_matches": [
+        [
+          "ENSG00000129925.11",
+          "chr16",
+          370787,
+          387113
+        ]
+      ],
+      "status": "resolved"
+    },
+    {
+      "gene": "TTC37",
+      "initial_status": "no_match",
+      "initial_matches": [],
+      "hgnc_symbol": {
+        "url": "https://rest.genenames.org/fetch/symbol/TTC37",
+        "sha256": "8894f25b148443f06dc41b57572bb08c4070b607c54d603f593a22bbb56e4140",
+        "records": []
+      },
+      "hgnc_previous_symbol": {
+        "url": "https://rest.genenames.org/fetch/prev_symbol/TTC37",
+        "sha256": "e1ff2c35c2651715f44e84e2ed1cb565760fdd2d138352da2ae9615508f0594b",
+        "records": [
+          {
+            "symbol": "SKIC3",
+            "hgnc_id": "HGNC:23639",
+            "status": "Approved",
+            "prev_symbol": [
+              "KIAA0372",
+              "TTC37"
+            ],
+            "ensembl_gene_id": "ENSG00000198677"
+          }
+        ]
+      },
+      "qualifying_approved_records": [
+        {
+          "symbol": "SKIC3",
+          "hgnc_id": "HGNC:23639",
+          "status": "Approved",
+          "prev_symbol": [
+            "KIAA0372",
+            "TTC37"
+          ],
+          "ensembl_gene_id": "ENSG00000198677"
+        }
+      ],
+      "gencode_matches": [
+        [
+          "ENSG00000198677.13",
+          "chr5",
+          95461754,
+          95555050
+        ]
+      ],
+      "status": "resolved"
+    }
+  ]
+}

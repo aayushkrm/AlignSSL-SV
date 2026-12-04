@@ -9,6 +9,15 @@ historical SSL study and its negative result. Maps to the Phase 0–5 plan in
 
 ---
 
+## 2026-12-05 continuation
+
+The interrupted HGNC history check completed before the session ended. Its
+[receipt and limitations](results/cmrg_gene_history_20261122_run01/) resolve
+eight of 13 initially unresolved symbols; five remain unplaced. The pilot
+territory remains provisional until a new BED is generated and frozen. No
+new biological result or caller comparison follows from this annotation check.
+Independent scientific, literature, and cluster reviews are in progress.
+
 ## 2026-09-22 research restart
 
 ### Scientific direction and source-field check — 2026-11-22 UTC
