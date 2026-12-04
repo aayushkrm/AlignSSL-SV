@@ -16,7 +16,9 @@ The interrupted HGNC history check completed before the session ended. Its
 eight of 13 initially unresolved symbols; five remain unplaced. The pilot
 territory remains provisional until a new BED is generated and frozen. No
 new biological result or caller comparison follows from this annotation check.
-Independent scientific, literature, and cluster reviews are in progress.
+An [independent reviewer](docs/research/2026-12-05-independent-pilot-review.md)
+recommends a bounded Manta diagnostic before any full scan. Literature and
+cluster checks are in progress.
 
 ## 2026-09-22 research restart
 
