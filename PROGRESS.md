@@ -31,12 +31,12 @@ The dedicated `/scratch/igorno-alignssl-del-pilot` workspace expires
 2027-01-04 01:14:13 cluster time with one renewal available. At the quota
 check, the account used 392.22 GiB of its 2 TiB hard limit. Array job
 `1655256` was submitted to stage the two generation-pinned NovaSeq FASTQs;
-both tasks were running at the first check. The committed
-[staging script](cluster/stage_novaseq_fastq_20261205.sbatch) verifies
-publisher CRC32C and size, computes SHA-256, and preserves partial files on
-failure. The cluster script SHA-256 matched the committed file. Receipt
-creation and successful completion are not yet established. No alignment or
-scientific caller comparison has been run.
+both tasks completed successfully in 11:49 and 11:26. The committed
+[staging script](cluster/stage_novaseq_fastq_20261205.sbatch) verified
+publisher CRC32C and size and recorded SHA-256. The cluster script SHA-256
+matched the committed file. The [staging receipt](results/hg002_novaseq_staging_20261205_run01/)
+records the checks and workspace expiry. No alignment or scientific caller
+comparison has been run.
 
 ## 2026-09-22 research restart
 

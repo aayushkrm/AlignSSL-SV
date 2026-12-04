@@ -1,0 +1,12 @@
+{
+  "cluster_job_array": "1655256",
+  "stage_script_commit": "b35abfe",
+  "stage_script_sha256": "72e64b552e516c9b05e1f0a5e8a39af964dedf64bf8fbcbb2ecae67bc4aff3f4",
+  "workspace": "/scratch/igorno-alignssl-del-pilot",
+  "workspace_expiry_cluster_time": "2027-01-04 01:14:13",
+  "receipt_source": "cluster output receipts and sacct, read 2026-12-05 cluster time",
+  "tasks": [
+    {"task": "1655256_1", "state": "COMPLETED", "exit_code": "0:0", "elapsed": "00:11:49", "generation": "1607665347333933", "size_bytes": 25664092287, "crc32c_base64": "3gIEMg==", "sha256": "b8d5cadbc01371cd808c455d4edfdb99ecdede117c5c466532cee02762af7c1a"},
+    {"task": "1655256_2", "state": "COMPLETED", "exit_code": "0:0", "elapsed": "00:11:26", "generation": "1607665347352230", "size_bytes": 26634286830, "crc32c_base64": "FjVYMA==", "sha256": "3c9775cd614a59fffbe20e6d2aa454fa0a70e2ee14574cfe3cdafe79eec9da66"}
+  ]
+}
