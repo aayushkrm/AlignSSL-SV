@@ -1,0 +1,25 @@
+{
+  "checked_utc": "2026-12-04T18:03:50.588817+00:00",
+  "script_sha256": "cbab87f6f0ac156e423d7cfe3d56e6ae783dbd5dc4c53742bf44733459b80743",
+  "method": "HTTP HEAD only; no FASTQ bytes checked",
+  "objects": [
+    {
+      "mate": 1,
+      "url": "https://storage.googleapis.com/brain-genomics-public/research/sequencing/fastq/novaseq/wgs_pcr_free/30x/HG002.novaseq.pcr-free.30x.R1.fastq.gz?generation=1607665347333933",
+      "generation": "1607665347333933",
+      "size_bytes": 25664092287,
+      "x_goog_hash": "crc32c=3gIEMg==",
+      "etag": "\"53a0e35f487d903fd3edffed735b1cd7\"",
+      "last_modified": "Fri, 11 Dec 2020 05:42:27 GMT"
+    },
+    {
+      "mate": 2,
+      "url": "https://storage.googleapis.com/brain-genomics-public/research/sequencing/fastq/novaseq/wgs_pcr_free/30x/HG002.novaseq.pcr-free.30x.R2.fastq.gz?generation=1607665347352230",
+      "generation": "1607665347352230",
+      "size_bytes": 26634286830,
+      "x_goog_hash": "crc32c=FjVYMA==",
+      "etag": "\"387b1cf1d39bdf3505aa59ac27097c39\"",
+      "last_modified": "Fri, 11 Dec 2020 05:42:27 GMT"
+    }
+  ]
+}
