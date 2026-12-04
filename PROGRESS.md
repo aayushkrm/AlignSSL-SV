@@ -25,6 +25,15 @@ final denominator. A [literature update](docs/research/2026-12-05-short-read-lit
 identifies SCARD as an additional short-read comparator to assess if the
 initial headroom test warrants a wider comparison.
 
+### Reference and tool setup — 2026-12-05
+
+Cluster job `1655260` is running in
+`/scratch/igorno-alignssl-del-pilot/setup_20261205` to prepare the specified
+NCBI GRCh38 no-alt reference and BWA 0.7.18 toolchain. A partial reference
+download was observed; completion, source checksums, and tool validation are
+not yet established. No alignment job has been submitted. Inspect the live
+job and setup status before retrying or launching dependent work.
+
 ### Population panel provenance — 2026-12-05
 
 A [source check](docs/research/2026-12-05-hprc-panel-provenance.md) found
