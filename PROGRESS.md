@@ -25,6 +25,13 @@ final denominator. A [literature update](docs/research/2026-12-05-short-read-lit
 identifies SCARD as an additional short-read comparator to assess if the
 initial headroom test warrants a wider comparison.
 
+### Population panel provenance — 2026-12-05
+
+A [source check](docs/research/2026-12-05-hprc-panel-provenance.md) found
+evidence that HG002 was held out from the proposed HPRC graph. Its parents
+are absent from the inspected roster. Extended-family exclusion and the exact
+v1.0 catalog construction chain remain to be verified before a novelty claim.
+
 ### Manta runtime fixture — 2026-12-05
 
 An [instrumented synthetic fixture](results/manta_signal53_diagnostic_20261205_run01/RESULT.md)
