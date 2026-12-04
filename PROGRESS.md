@@ -52,6 +52,16 @@ checks runtime plumbing only; it does not explain the earlier signal-53 events
 or establish caller sensitivity. The fixture scratch expires 2026-12-19
 01:14:20 cluster time.
 
+### VCF record primitives — 2026-12-05
+
+Synthetic-only literal VCF parsing and target-specific GT checks were added.
+An [independent review](docs/research/2026-12-05-vcf-primitive-review.md)
+found and verified fixes for malformed input and multiallelic cases. The
+focused tests passed (21 tests, eight subtests). The broader suite retains an
+[end-to-end accuracy failure](docs/research/2026-12-05-e2e-test-triage.md)
+in the worker's temporary environment; it is not a clean suite pass. No real
+truth or caller records have been scored by these primitives.
+
 ### Evaluator primitives — 2026-12-05
 
 Synthetic deletion eligibility primitives now cover repeat shifts, interval
