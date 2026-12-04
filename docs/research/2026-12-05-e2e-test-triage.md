@@ -14,3 +14,8 @@ that interpreter lacks PyTorch. It therefore did not reproduce or resolve the
 failure. The full-suite result is not a clean pass. Preserve the threshold and
 investigate in the original environment if this historical pipeline becomes
 relevant; do not infer a regression from the VCF code without further evidence.
+
+The VCF worker subsequently reported a second full-suite run in its temporary
+environment: 1,492 passed, 49 skipped and the same end-to-end test failed at
+0.667. This is a second report in that environment, not an independent rerun
+in the dependency-limited local interpreter.
