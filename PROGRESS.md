@@ -17,8 +17,8 @@ eight of 13 initially unresolved symbols; five remain unplaced. The pilot
 territory remains provisional until a new BED is generated and frozen. No
 new biological result or caller comparison follows from this annotation check.
 An [independent reviewer](docs/research/2026-12-05-independent-pilot-review.md)
-recommends a bounded Manta diagnostic before any full scan. Literature and
-cluster checks are in progress.
+recommends a bounded Manta diagnostic before any full scan. A [cluster check](docs/research/2026-12-05-cluster-check.md) found an empty
+account queue and an unresolved BAM reference. Literature review is in progress.
 
 ## 2026-09-22 research restart
 
@@ -98,8 +98,11 @@ independent review support a bounded baseline diagnostic. The exact FASTA
 for the prealigned BAM is unverified. A fresh common alignment from pinned
 FASTQs is an alternative under review. No caller campaign has started.
 
-The cluster queue contains `1000g_wget`, whose paths identify the separate
-Alice CNN workflow; it was left running. One workspace's project ownership
+On 22 November the cluster queue contained `1000g_wget`, whose paths identify
+the separate Alice CNN workflow; it was left running. On 5 December the account
+queue was empty and accounting reported task `1637246_1` failed on 23 November
+(exit 1), with the other array tasks cancelled. No job was changed during this
+check. One workspace's project ownership
 remains unclear. At the user's explicit request it was extended until
 2026-12-22 19:44:39 cluster time, using its last available renewal. Its
 contents were not changed. Local disk shows about 14 GiB free. The publication
