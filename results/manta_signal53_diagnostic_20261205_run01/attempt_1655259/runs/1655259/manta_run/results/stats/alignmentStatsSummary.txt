@@ -1,0 +1,18 @@
+group:	/scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655259/fixture/synthetic.bam
+fragment length observations:	128
+fragment length quantiles:
+0.01	320
+0.05	320
+0.1	320
+0.25	320
+0.5	320
+0.75	320
+0.9	320
+0.95	320
+0.99	320
+Total sampled reads:	256
+Total sampled paired reads:	256
+Total sampled unpaired reads:	0
+Total sampled paired reads with low MAPQ:	0
+Total sampled high-confidence read pairs passing all filters:	128
+

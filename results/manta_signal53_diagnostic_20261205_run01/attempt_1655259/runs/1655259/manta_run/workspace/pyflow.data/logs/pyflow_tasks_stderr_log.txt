@@ -1,0 +1,66 @@
+[2026-12-04T18:28:46.822270Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getAlignmentStats_makeTmpDir] Task: 'getAlignmentStats_makeTmpDir' exit code: '0'
+[2026-12-04T18:28:46.822937Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getAlignmentStats_makeTmpDir] Task: 'getAlignmentStats_makeTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:46.893567Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_makeTmpDir] Task: 'getChromDepth_makeTmpDir' exit code: '0'
+[2026-12-04T18:28:46.894106Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_makeTmpDir] Task: 'getChromDepth_makeTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:46.997499Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [getAlignmentStats_generateStats_000] WARNING: read pair statistics did not converge for read group '' in bam file '/scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655259/fixture/synthetic.bam
+[2026-12-04T18:28:46.997895Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [getAlignmentStats_generateStats_000] 	Total high-confidence read pairs (FR) used for insert size estimation: 128
+[2026-12-04T18:28:46.998141Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [getAlignmentStats_generateStats_000] 	Total sampled reads: 256
+[2026-12-04T18:28:46.998376Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [getAlignmentStats_generateStats_000] 	Total sampled paired reads: 256
+[2026-12-04T18:28:46.998608Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [getAlignmentStats_generateStats_000] 	Total sampled paired reads passing MAPQ filter: 256
+[2026-12-04T18:28:46.998866Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [getAlignmentStats_generateStats_000] 	Total sampled high-confidence read pairs passing all filters: 128
+[2026-12-04T18:28:46.999131Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [getAlignmentStats_generateStats_000] 
+[2026-12-04T18:28:47.000856Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getAlignmentStats_generateStats_000] Task: 'getAlignmentStats_generateStats_000' exit code: '0'
+[2026-12-04T18:28:47.001238Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getAlignmentStats_generateStats_000] Task: 'getAlignmentStats_generateStats_000' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.083727Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getAlignmentStats_mergeStats] Task: 'getAlignmentStats_mergeStats' exit code: '0'
+[2026-12-04T18:28:47.084231Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getAlignmentStats_mergeStats] Task: 'getAlignmentStats_mergeStats' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.138034Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getAlignmentStats_removeTmpDir] Task: 'getAlignmentStats_removeTmpDir' exit code: '0'
+[2026-12-04T18:28:47.138529Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getAlignmentStats_removeTmpDir] Task: 'getAlignmentStats_removeTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.212241Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:summarizeStats] Task: 'summarizeStats' exit code: '0'
+[2026-12-04T18:28:47.212738Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:summarizeStats] Task: 'summarizeStats' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.266820Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_sample000_makeTmpDir] Task: 'getChromDepth_sample000_makeTmpDir' exit code: '0'
+[2026-12-04T18:28:47.267316Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_sample000_makeTmpDir] Task: 'getChromDepth_sample000_makeTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.349064Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_sample000_estimateChromDepth_000_chrFixture] Task: 'getChromDepth_sample000_estimateChromDepth_000_chrFixture' exit code: '0'
+[2026-12-04T18:28:47.349590Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_sample000_estimateChromDepth_000_chrFixture] Task: 'getChromDepth_sample000_estimateChromDepth_000_chrFixture' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.414925Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_sample000_catChromDepth] Task: 'getChromDepth_sample000_catChromDepth' exit code: '0'
+[2026-12-04T18:28:47.415427Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_sample000_catChromDepth] Task: 'getChromDepth_sample000_catChromDepth' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.483934Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_mergeChromDepth] Task: 'getChromDepth_mergeChromDepth' exit code: '0'
+[2026-12-04T18:28:47.484433Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_mergeChromDepth] Task: 'getChromDepth_mergeChromDepth' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.524225Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:makeGraphTmpDir] Task: 'makeGraphTmpDir' exit code: '0'
+[2026-12-04T18:28:47.524734Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:makeGraphTmpDir] Task: 'makeGraphTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.652725Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:makeLocusGraph_chromId_000_chrFixture_0000] Task: 'makeLocusGraph_chromId_000_chrFixture_0000' exit code: '0'
+[2026-12-04T18:28:47.653243Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:makeLocusGraph_chromId_000_chrFixture_0000] Task: 'makeLocusGraph_chromId_000_chrFixture_0000' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.704859Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_removeTmpDir] Task: 'getChromDepth_removeTmpDir' exit code: '0'
+[2026-12-04T18:28:47.705349Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:getChromDepth_removeTmpDir] Task: 'getChromDepth_removeTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.783743Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:mergeLocusGraph] Task: 'mergeLocusGraph' exit code: '0'
+[2026-12-04T18:28:47.784247Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:mergeLocusGraph] Task: 'mergeLocusGraph' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.834824Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:removeTmpDir] Task: 'removeTmpDir' exit code: '0'
+[2026-12-04T18:28:47.835348Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:removeTmpDir] Task: 'removeTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.910893Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:locusGraphStats] Task: 'locusGraphStats' exit code: '0'
+[2026-12-04T18:28:47.911381Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:locusGraphStats] Task: 'locusGraphStats' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:47.974127Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:checkLocusGraph] Task: 'checkLocusGraph' exit code: '0'
+[2026-12-04T18:28:47.974626Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:checkLocusGraph] Task: 'checkLocusGraph' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.027856Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:makeHyGenDir] Task: 'makeHyGenDir' exit code: '0'
+[2026-12-04T18:28:48.028384Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:makeHyGenDir] Task: 'makeHyGenDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.126824Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:generateCandidateSV_0000] Task: 'generateCandidateSV_0000' exit code: '0'
+[2026-12-04T18:28:48.127353Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:generateCandidateSV_0000] Task: 'generateCandidateSV_0000' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.223010Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:fixVcfHeader_sortCandidateSV] Task: 'fixVcfHeader_sortCandidateSV' exit code: '0'
+[2026-12-04T18:28:48.223521Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:fixVcfHeader_sortCandidateSV] Task: 'fixVcfHeader_sortCandidateSV' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.292410Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:sortEdgeRuntimeLogs] Task: 'sortEdgeRuntimeLogs' exit code: '0'
+[2026-12-04T18:28:48.292930Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:sortEdgeRuntimeLogs] Task: 'sortEdgeRuntimeLogs' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.361940Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:sort_sortCandidateSV] Task: 'sort_sortCandidateSV' exit code: '0'
+[2026-12-04T18:28:48.362446Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:sort_sortCandidateSV] Task: 'sort_sortCandidateSV' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.424004Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:extractSmallIndels] Task: 'extractSmallIndels' exit code: '0'
+[2026-12-04T18:28:48.424506Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:extractSmallIndels] Task: 'extractSmallIndels' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.473144Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:extractSmallIndels_tabix] Task: 'extractSmallIndels_tabix' exit code: '0'
+[2026-12-04T18:28:48.473663Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:extractSmallIndels_tabix] Task: 'extractSmallIndels_tabix' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.547617Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:fixVcfHeader_sortDiploidSV] Task: 'fixVcfHeader_sortDiploidSV' exit code: '0'
+[2026-12-04T18:28:48.548149Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:fixVcfHeader_sortDiploidSV] Task: 'fixVcfHeader_sortDiploidSV' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.599588Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:tabix_sortCandidateSV] Task: 'tabix_sortCandidateSV' exit code: '0'
+[2026-12-04T18:28:48.600104Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:tabix_sortCandidateSV] Task: 'tabix_sortCandidateSV' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.702169Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [sort_sortDiploidSV] Processed 0 sites in the vcf.
+[2026-12-04T18:28:48.702583Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [sort_sortDiploidSV] Filtered 0 sites due to ploidy.
+[2026-12-04T18:28:48.702833Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [sort_sortDiploidSV] Filtered sites: {}
+[2026-12-04T18:28:48.706895Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:sort_sortDiploidSV] Task: 'sort_sortDiploidSV' exit code: '0'
+[2026-12-04T18:28:48.707303Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:sort_sortDiploidSV] Task: 'sort_sortDiploidSV' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-04T18:28:48.779772Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:tabix_sortDiploidSV] Task: 'tabix_sortDiploidSV' exit code: '0'
+[2026-12-04T18:28:48.780345Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [pyflowTaskWrapper:tabix_sortDiploidSV] Task: 'tabix_sortDiploidSV' complete. elapsedSec: 0 elapsedCoreSec: 0

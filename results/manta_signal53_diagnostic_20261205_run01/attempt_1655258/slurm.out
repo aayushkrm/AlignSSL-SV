@@ -1,0 +1,119 @@
+2026-12-04T18:22:11.228425430Z	SCRIPT_ENTERED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	cpus=1 nodes=1 gpu=0
+2026-12-04T18:22:11.319824967Z	SIGNAL_TRAPS_INSTALLED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	signal_53=RTMIN+19
+2026-12-04T18:22:11.441351673Z	ALLOCATION_ACCEPTED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	partition=debug cpus=1 mem=4096
+2026-12-04T18:22:12.361409798Z	RUNTIME_METADATA_CAPTURED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	script_image_slurm_and_tool_versions_saved
+2026-12-04T18:22:13.197265282Z	SYNTHETIC_FIXTURE_READY	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	reference_bp=1000000 read_pairs=32 bam_bytes=3228
+2026-12-04T18:22:13.322396275Z	STEP_STARTED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_version argv0=singularity
+1.6.0
+2026-12-04T18:22:14.051493685Z	STEP_FINISHED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_version command_status=0 tee_status=0
+2026-12-04T18:22:14.178572837Z	STEP_STARTED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_config argv0=singularity
+
+Successfully created workflow run script.
+To execute the workflow, run the following script and set appropriate options:
+
+/scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/manta_run/runWorkflow.py
+2026-12-04T18:22:14.705518558Z	STEP_FINISHED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_config command_status=0 tee_status=0
+2026-12-04T18:22:14.830977539Z	STEP_STARTED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_workflow argv0=singularity
+[2026-12-04T18:22:15.375606Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Initiating pyFlow run
+[2026-12-04T18:22:15.376204Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] pyFlowClientWorkflowClass: MantaWorkflow
+[2026-12-04T18:22:15.376382Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] pyFlowVersion: 1.1.20
+[2026-12-04T18:22:15.376541Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] pythonVersion: 2.7.15.final.0
+[2026-12-04T18:22:15.376697Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] WorkingDir: '/beegfs/datasets/home/igorno'
+[2026-12-04T18:22:15.376863Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] ProcessCmdLine: '/scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/manta_run/runWorkflow.py -m local -j 1'
+[2026-12-04T18:22:15.377037Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [RunParameters] mode: local
+[2026-12-04T18:22:15.377189Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [RunParameters] nCores: 1
+[2026-12-04T18:22:15.377339Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [RunParameters] memMb: 257217
+[2026-12-04T18:22:15.377490Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [RunParameters] dataDir: /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/manta_run/workspace/pyflow.data
+[2026-12-04T18:22:15.377638Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [RunParameters] isDryRun: False
+[2026-12-04T18:22:15.377784Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [RunParameters] isContinue: False
+[2026-12-04T18:22:15.377935Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [RunParameters] isForceContinue: True
+[2026-12-04T18:22:15.378087Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [RunParameters] mailTo: ''
+[2026-12-04T18:22:15.378587Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:masterWorkflow] Starting task specification for master workflow
+[2026-12-04T18:22:15.378782Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [MantaWorkflow] Initiating Manta workflow version: 1.6.0
+[2026-12-04T18:22:15.379194Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getAlignmentStats_makeTmpDir' to master workflow
+[2026-12-04T18:22:15.379779Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getAlignmentStats_generateStats_000' to master workflow
+[2026-12-04T18:22:15.380363Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getAlignmentStats_mergeStats' to master workflow
+[2026-12-04T18:22:15.380736Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] Launching command task: 'getAlignmentStats_makeTmpDir' from master workflow
+[2026-12-04T18:22:15.380988Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getAlignmentStats_removeTmpDir' to master workflow
+[2026-12-04T18:22:15.381385Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'summarizeStats' to master workflow
+[2026-12-04T18:22:15.381718Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getChromDepth_makeTmpDir' to master workflow
+[2026-12-04T18:22:15.382069Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getChromDepth_sample000_makeTmpDir' to master workflow
+[2026-12-04T18:22:15.382521Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getChromDepth_sample000_estimateChromDepth_000_chrFixture' to master workflow
+[2026-12-04T18:22:15.383191Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getChromDepth_sample000_catChromDepth' to master workflow
+[2026-12-04T18:22:15.383688Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getChromDepth_mergeChromDepth' to master workflow
+[2026-12-04T18:22:15.384159Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'getChromDepth_removeTmpDir' to master workflow
+[2026-12-04T18:22:15.384739Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'makeGraphTmpDir' to master workflow
+[2026-12-04T18:22:15.385226Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'makeLocusGraph_chromId_000_chrFixture_0000' to master workflow
+[2026-12-04T18:22:15.385844Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding sub-workflow task 'mergeLocusGraphInputList' to master workflow
+[2026-12-04T18:22:15.386351Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'mergeLocusGraph' to master workflow
+[2026-12-04T18:22:15.386691Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'checkLocusGraph' to master workflow
+[2026-12-04T18:22:15.387250Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'removeTmpDir' to master workflow
+[2026-12-04T18:22:15.387633Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'locusGraphStats' to master workflow
+[2026-12-04T18:22:15.388379Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'makeHyGenDir' to master workflow
+[2026-12-04T18:22:15.388768Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'generateCandidateSV_0000' to master workflow
+[2026-12-04T18:22:15.389106Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'fixVcfHeader_sortCandidateSV' to master workflow
+[2026-12-04T18:22:15.389606Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding sub-workflow task 'sortCandidateSVInputList' to master workflow
+[2026-12-04T18:22:15.390368Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'sort_sortCandidateSV' to master workflow
+[2026-12-04T18:22:15.391184Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'tabix_sortCandidateSV' to master workflow
+[2026-12-04T18:22:15.393374Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'fixVcfHeader_sortDiploidSV' to master workflow
+[2026-12-04T18:22:15.394619Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding sub-workflow task 'sortDiploidSVInputList' to master workflow
+[2026-12-04T18:22:15.395160Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:getAlignmentStats_makeTmpDir] Task initiated on local node
+[2026-12-04T18:22:15.395355Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'sort_sortDiploidSV' to master workflow
+[2026-12-04T18:22:15.396350Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'tabix_sortDiploidSV' to master workflow
+[2026-12-04T18:22:15.396684Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'extractSmallIndels' to master workflow
+[2026-12-04T18:22:15.397126Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'extractSmallIndels_tabix' to master workflow
+[2026-12-04T18:22:15.398184Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding sub-workflow task 'sortEdgeRuntimeLogsInputList' to master workflow
+[2026-12-04T18:22:15.398629Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] Adding command task 'sortEdgeRuntimeLogs' to master workflow
+[2026-12-04T18:22:15.399588Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:masterWorkflow] Finished task specification for master workflow
+[2026-12-04T18:22:15.463016Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] Completed command task: 'getAlignmentStats_makeTmpDir' launched from master workflow
+[2026-12-04T18:22:15.463710Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] Launching command task: 'getChromDepth_makeTmpDir' from master workflow
+[2026-12-04T18:22:15.467610Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:getChromDepth_makeTmpDir] Task initiated on local node
+[2026-12-04T18:22:15.527607Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] Completed command task: 'getChromDepth_makeTmpDir' launched from master workflow
+[2026-12-04T18:22:15.528341Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] Launching command task: 'getAlignmentStats_generateStats_000' from master workflow
+[2026-12-04T18:22:15.532193Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:getAlignmentStats_generateStats_000] Task initiated on local node
+[2026-12-04T18:22:15.601733Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:getAlignmentStats_generateStats_000] [WARNING] Task: 'getAlignmentStats_generateStats_000' failed but qualifies for retry. Total task failures (including this one): 1. Task command: '/usr/local/libexec/GetAlignmentStats --ref /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.fa --output-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/manta_run/workspace/alignmentStats.xml.tmpdir/alignmentStats.xml.000.xml --align-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.bam'
+[2026-12-04T18:23:45.611627Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:getAlignmentStats_generateStats_000] Retrying task: 'getAlignmentStats_generateStats_000'. Total prior task failures: 1
+[2026-12-04T18:23:45.615073Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:getAlignmentStats_generateStats_000] Task initiated on local node
+[2026-12-04T18:23:45.657998Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:getAlignmentStats_generateStats_000] [WARNING] Task: 'getAlignmentStats_generateStats_000' failed but qualifies for retry. Total task failures (including this one): 2. Task command: '/usr/local/libexec/GetAlignmentStats --ref /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.fa --output-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/manta_run/workspace/alignmentStats.xml.tmpdir/alignmentStats.xml.000.xml --align-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.bam'
+[2026-12-04T18:25:15.660770Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:getAlignmentStats_generateStats_000] Retrying task: 'getAlignmentStats_generateStats_000'. Total prior task failures: 2
+[2026-12-04T18:25:15.664350Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskRunner:getAlignmentStats_generateStats_000] Task initiated on local node
+[2026-12-04T18:25:15.711076Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] Failed to complete command task: 'getAlignmentStats_generateStats_000' launched from master workflow, error code: 1, command: '/usr/local/libexec/GetAlignmentStats --ref /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.fa --output-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/manta_run/workspace/alignmentStats.xml.tmpdir/alignmentStats.xml.000.xml --align-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.bam'
+[2026-12-04T18:25:15.711360Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [getAlignmentStats_generateStats_000] Error Message:
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [getAlignmentStats_generateStats_000] Last 15 stderr lines from task (of 15 total lines):
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.698491Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] FATAL_ERROR: 2026-Dec-05 01:25:15 /opt/conda/conda-bld/manta_1738674538883/work/src/c++/lib/manta/ReadGroupStatsUtil.cpp(210): Throw in function finalize
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.698941Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] Dynamic exception type: boost::wrapexcept<illumina::common::GeneralException>
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.699177Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] std::exception::what: Too few high-confidence read pairs (32) to determine pair orientation for read group '' in bam file '/scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.bam'
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.699418Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	At least 100 high-confidence read pairs are required to determine pair orientation.
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.699672Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	Total sampled reads: 64
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.699902Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	Total sampled paired reads: 64
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.700148Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	Total sampled paired reads passing MAPQ filter: 64
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.700379Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	Total sampled high-confidence read pairs passing all filters: 32
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.700616Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.700888Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.701102Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.701342Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] cmdline:	/usr/local/libexec/GetAlignmentStats --ref /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.fa --output-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/manta_run/workspace/alignmentStats.xml.tmpdir/alignmentStats.xml.000.xml --align-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.bam
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.701543Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] version:	1.6.0
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.701743Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] buildTime:	2025-02-04T13:14:50.220368Z
+[2026-12-04T18:25:15.711532Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] [2026-12-04T18:25:15.702011Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] compiler:	g++-13.3.0
+[2026-12-04T18:25:15.711801Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [TaskManager] [ERROR] Shutting down task submission. Waiting for remaining tasks to complete.
+[2026-12-04T18:25:33.647281Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] Workflow terminated due to the following task errors:
+[2026-12-04T18:25:33.647581Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] Failed to complete command task: 'getAlignmentStats_generateStats_000' launched from master workflow, error code: 1, command: '/usr/local/libexec/GetAlignmentStats --ref /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.fa --output-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/manta_run/workspace/alignmentStats.xml.tmpdir/alignmentStats.xml.000.xml --align-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.bam'
+[2026-12-04T18:25:33.647767Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [getAlignmentStats_generateStats_000] Error Message:
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [getAlignmentStats_generateStats_000] Last 15 stderr lines from task (of 15 total lines):
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.698491Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] FATAL_ERROR: 2026-Dec-05 01:25:15 /opt/conda/conda-bld/manta_1738674538883/work/src/c++/lib/manta/ReadGroupStatsUtil.cpp(210): Throw in function finalize
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.698941Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] Dynamic exception type: boost::wrapexcept<illumina::common::GeneralException>
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.699177Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] std::exception::what: Too few high-confidence read pairs (32) to determine pair orientation for read group '' in bam file '/scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.bam'
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.699418Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	At least 100 high-confidence read pairs are required to determine pair orientation.
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.699672Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	Total sampled reads: 64
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.699902Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	Total sampled paired reads: 64
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.700148Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	Total sampled paired reads passing MAPQ filter: 64
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.700379Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 	Total sampled high-confidence read pairs passing all filters: 32
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.700616Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.700888Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.701102Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] 
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.701342Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] cmdline:	/usr/local/libexec/GetAlignmentStats --ref /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.fa --output-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/manta_run/workspace/alignmentStats.xml.tmpdir/alignmentStats.xml.000.xml --align-file /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655258/fixture/synthetic.bam
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.701543Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] version:	1.6.0
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.701743Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] buildTime:	2025-02-04T13:14:50.220368Z
+[2026-12-04T18:25:33.647932Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [WorkflowRunner] [ERROR] [2026-12-04T18:25:15.702011Z] [hydra-n12.ipa.icgbio.ru] [469666_1] [getAlignmentStats_generateStats_000] compiler:	g++-13.3.0
+2026-12-04T18:25:33.710857427Z	COMMAND_ERROR	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	status=1 line=167 command=tee "$RUN_DIR/$label.log"
+2026-12-04T18:25:33.788577470Z	SCRIPT_EXIT	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	status=1

@@ -1,0 +1,10 @@
+purpose=engineering_fixture_only
+scientific_claims=none
+job_id=1655259
+node=hydra-n12.ipa.icgbio.ru
+caller=Manta 1.6.0
+reference=deterministic_synthetic_chrFixture_1000000bp
+read_pairs=128
+resource_cpus=1
+resource_mem=4096
+status=PASS

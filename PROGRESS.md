@@ -25,6 +25,16 @@ final denominator. A [literature update](docs/research/2026-12-05-short-read-lit
 identifies SCARD as an additional short-read comparator to assess if the
 initial headroom test warrants a wider comparison.
 
+### Manta runtime fixture — 2026-12-05
+
+An [instrumented synthetic fixture](results/manta_signal53_diagnostic_20261205_run01/RESULT.md)
+failed first because 32 pairs were insufficient for Manta's orientation
+estimate. A revised 128-pair fixture completed as job `1655259`, producing
+header-valid, gzip-valid candidate and scored VCFs with zero records. This
+checks runtime plumbing only; it does not explain the earlier signal-53 events
+or establish caller sensitivity. The fixture scratch expires 2026-12-19
+01:14:20 cluster time.
+
 ### Evaluator primitives — 2026-12-05
 
 Synthetic deletion eligibility primitives now cover repeat shifts, interval

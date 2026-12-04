@@ -1,0 +1,12 @@
+2026-12-04T18:22:11.228425430Z	SCRIPT_ENTERED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	cpus=1 nodes=1 gpu=0
+2026-12-04T18:22:11.319824967Z	SIGNAL_TRAPS_INSTALLED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	signal_53=RTMIN+19
+2026-12-04T18:22:11.441351673Z	ALLOCATION_ACCEPTED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	partition=debug cpus=1 mem=4096
+2026-12-04T18:22:12.361409798Z	RUNTIME_METADATA_CAPTURED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	script_image_slurm_and_tool_versions_saved
+2026-12-04T18:22:13.197265282Z	SYNTHETIC_FIXTURE_READY	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	reference_bp=1000000 read_pairs=32 bam_bytes=3228
+2026-12-04T18:22:13.322396275Z	STEP_STARTED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_version argv0=singularity
+2026-12-04T18:22:14.051493685Z	STEP_FINISHED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_version command_status=0 tee_status=0
+2026-12-04T18:22:14.178572837Z	STEP_STARTED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_config argv0=singularity
+2026-12-04T18:22:14.705518558Z	STEP_FINISHED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_config command_status=0 tee_status=0
+2026-12-04T18:22:14.830977539Z	STEP_STARTED	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	name=manta_workflow argv0=singularity
+2026-12-04T18:25:33.710857427Z	COMMAND_ERROR	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	status=1 line=167 command=tee "$RUN_DIR/$label.log"
+2026-12-04T18:25:33.788577470Z	SCRIPT_EXIT	job_id=1655258	step_id=batch	pid=469502	node=hydra-n12.ipa.icgbio.ru	status=1

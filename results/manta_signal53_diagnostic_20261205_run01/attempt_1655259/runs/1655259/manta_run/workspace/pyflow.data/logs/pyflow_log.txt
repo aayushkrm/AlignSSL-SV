@@ -1,0 +1,155 @@
+[2026-12-04T18:28:46.771915Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Initiating pyFlow run
+[2026-12-04T18:28:46.772550Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] pyFlowClientWorkflowClass: MantaWorkflow
+[2026-12-04T18:28:46.772715Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] pyFlowVersion: 1.1.20
+[2026-12-04T18:28:46.772899Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] pythonVersion: 2.7.15.final.0
+[2026-12-04T18:28:46.773094Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] WorkingDir: '/beegfs/scratch/ws/ws1/igorno-alignssl_manta_sig53_diag_20261205'
+[2026-12-04T18:28:46.773253Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] ProcessCmdLine: '/scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655259/manta_run/runWorkflow.py -m local -j 1'
+[2026-12-04T18:28:46.773405Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] [RunParameters] mode: local
+[2026-12-04T18:28:46.773565Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] [RunParameters] nCores: 1
+[2026-12-04T18:28:46.773729Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] [RunParameters] memMb: 257217
+[2026-12-04T18:28:46.773909Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] [RunParameters] dataDir: /scratch/igorno-alignssl_manta_sig53_diag_20261205/runs/1655259/manta_run/workspace/pyflow.data
+[2026-12-04T18:28:46.774074Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] [RunParameters] isDryRun: False
+[2026-12-04T18:28:46.774227Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] [RunParameters] isContinue: False
+[2026-12-04T18:28:46.774379Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] [RunParameters] isForceContinue: True
+[2026-12-04T18:28:46.774525Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] [RunParameters] mailTo: ''
+[2026-12-04T18:28:46.775059Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:masterWorkflow] Starting task specification for master workflow
+[2026-12-04T18:28:46.775255Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [MantaWorkflow] Initiating Manta workflow version: 1.6.0
+[2026-12-04T18:28:46.775631Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getAlignmentStats_makeTmpDir' to master workflow
+[2026-12-04T18:28:46.776275Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getAlignmentStats_generateStats_000' to master workflow
+[2026-12-04T18:28:46.776716Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getAlignmentStats_makeTmpDir' from master workflow
+[2026-12-04T18:28:46.776993Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getAlignmentStats_mergeStats' to master workflow
+[2026-12-04T18:28:46.777447Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getAlignmentStats_removeTmpDir' to master workflow
+[2026-12-04T18:28:46.777941Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'summarizeStats' to master workflow
+[2026-12-04T18:28:46.778286Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getChromDepth_makeTmpDir' to master workflow
+[2026-12-04T18:28:46.778638Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getChromDepth_sample000_makeTmpDir' to master workflow
+[2026-12-04T18:28:46.779336Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getChromDepth_sample000_estimateChromDepth_000_chrFixture' to master workflow
+[2026-12-04T18:28:46.779744Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getChromDepth_sample000_catChromDepth' to master workflow
+[2026-12-04T18:28:46.780044Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getChromDepth_mergeChromDepth' to master workflow
+[2026-12-04T18:28:46.780366Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'getChromDepth_removeTmpDir' to master workflow
+[2026-12-04T18:28:46.780761Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'makeGraphTmpDir' to master workflow
+[2026-12-04T18:28:46.782514Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'makeLocusGraph_chromId_000_chrFixture_0000' to master workflow
+[2026-12-04T18:28:46.783092Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding sub-workflow task 'mergeLocusGraphInputList' to master workflow
+[2026-12-04T18:28:46.783477Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'mergeLocusGraph' to master workflow
+[2026-12-04T18:28:46.783814Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'checkLocusGraph' to master workflow
+[2026-12-04T18:28:46.784157Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'removeTmpDir' to master workflow
+[2026-12-04T18:28:46.784523Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'locusGraphStats' to master workflow
+[2026-12-04T18:28:46.784909Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'makeHyGenDir' to master workflow
+[2026-12-04T18:28:46.785456Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getAlignmentStats_makeTmpDir] Task initiated on local node
+[2026-12-04T18:28:46.786123Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'generateCandidateSV_0000' to master workflow
+[2026-12-04T18:28:46.786522Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'fixVcfHeader_sortCandidateSV' to master workflow
+[2026-12-04T18:28:46.786974Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding sub-workflow task 'sortCandidateSVInputList' to master workflow
+[2026-12-04T18:28:46.787336Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'sort_sortCandidateSV' to master workflow
+[2026-12-04T18:28:46.787800Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'tabix_sortCandidateSV' to master workflow
+[2026-12-04T18:28:46.788181Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'fixVcfHeader_sortDiploidSV' to master workflow
+[2026-12-04T18:28:46.789211Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding sub-workflow task 'sortDiploidSVInputList' to master workflow
+[2026-12-04T18:28:46.789643Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'sort_sortDiploidSV' to master workflow
+[2026-12-04T18:28:46.790718Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'tabix_sortDiploidSV' to master workflow
+[2026-12-04T18:28:46.791129Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'extractSmallIndels' to master workflow
+[2026-12-04T18:28:46.791569Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'extractSmallIndels_tabix' to master workflow
+[2026-12-04T18:28:46.792611Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding sub-workflow task 'sortEdgeRuntimeLogsInputList' to master workflow
+[2026-12-04T18:28:46.793008Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Adding command task 'sortEdgeRuntimeLogs' to master workflow
+[2026-12-04T18:28:46.793318Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:masterWorkflow] Finished task specification for master workflow
+[2026-12-04T18:28:46.857637Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getAlignmentStats_makeTmpDir' launched from master workflow
+[2026-12-04T18:28:46.858638Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getChromDepth_makeTmpDir' from master workflow
+[2026-12-04T18:28:46.862512Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getChromDepth_makeTmpDir] Task initiated on local node
+[2026-12-04T18:28:46.922464Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getChromDepth_makeTmpDir' launched from master workflow
+[2026-12-04T18:28:46.923227Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getAlignmentStats_generateStats_000' from master workflow
+[2026-12-04T18:28:46.927129Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getAlignmentStats_generateStats_000] Task initiated on local node
+[2026-12-04T18:28:47.037213Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getAlignmentStats_generateStats_000' launched from master workflow
+[2026-12-04T18:28:47.038019Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getAlignmentStats_mergeStats' from master workflow
+[2026-12-04T18:28:47.041886Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getAlignmentStats_mergeStats] Task initiated on local node
+[2026-12-04T18:28:47.101869Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getAlignmentStats_mergeStats' launched from master workflow
+[2026-12-04T18:28:47.102579Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getAlignmentStats_removeTmpDir' from master workflow
+[2026-12-04T18:28:47.106443Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getAlignmentStats_removeTmpDir] Task initiated on local node
+[2026-12-04T18:28:47.166353Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getAlignmentStats_removeTmpDir' launched from master workflow
+[2026-12-04T18:28:47.167078Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'summarizeStats' from master workflow
+[2026-12-04T18:28:47.170994Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:summarizeStats] Task initiated on local node
+[2026-12-04T18:28:47.230873Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'summarizeStats' launched from master workflow
+[2026-12-04T18:28:47.231565Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getChromDepth_sample000_makeTmpDir' from master workflow
+[2026-12-04T18:28:47.235742Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getChromDepth_sample000_makeTmpDir] Task initiated on local node
+[2026-12-04T18:28:47.295322Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getChromDepth_sample000_makeTmpDir' launched from master workflow
+[2026-12-04T18:28:47.296013Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getChromDepth_sample000_estimateChromDepth_000_chrFixture' from master workflow
+[2026-12-04T18:28:47.300180Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getChromDepth_sample000_estimateChromDepth_000_chrFixture] Task initiated on local node
+[2026-12-04T18:28:47.359865Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getChromDepth_sample000_estimateChromDepth_000_chrFixture' launched from master workflow
+[2026-12-04T18:28:47.360531Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getChromDepth_sample000_catChromDepth' from master workflow
+[2026-12-04T18:28:47.364546Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getChromDepth_sample000_catChromDepth] Task initiated on local node
+[2026-12-04T18:28:47.424337Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getChromDepth_sample000_catChromDepth' launched from master workflow
+[2026-12-04T18:28:47.424999Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getChromDepth_mergeChromDepth' from master workflow
+[2026-12-04T18:28:47.429050Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getChromDepth_mergeChromDepth] Task initiated on local node
+[2026-12-04T18:28:47.488885Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getChromDepth_mergeChromDepth' launched from master workflow
+[2026-12-04T18:28:47.489540Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'makeGraphTmpDir' from master workflow
+[2026-12-04T18:28:47.493499Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:makeGraphTmpDir] Task initiated on local node
+[2026-12-04T18:28:47.553418Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'makeGraphTmpDir' launched from master workflow
+[2026-12-04T18:28:47.554102Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'makeLocusGraph_chromId_000_chrFixture_0000' from master workflow
+[2026-12-04T18:28:47.558239Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:makeLocusGraph_chromId_000_chrFixture_0000] Task initiated on local node
+[2026-12-04T18:28:47.668068Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'makeLocusGraph_chromId_000_chrFixture_0000' launched from master workflow
+[2026-12-04T18:28:47.668660Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching sub-workflow task: 'mergeLocusGraphInputList' from master workflow
+[2026-12-04T18:28:47.668919Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:mergeLocusGraphInputList] Starting task specification for sub-workflow
+[2026-12-04T18:28:47.669303Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'getChromDepth_removeTmpDir' from master workflow
+[2026-12-04T18:28:47.670125Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:mergeLocusGraphInputList] Finished task specification for sub-workflow
+[2026-12-04T18:28:47.670870Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed sub-workflow task: 'mergeLocusGraphInputList' launched from master workflow
+[2026-12-04T18:28:47.673630Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:getChromDepth_removeTmpDir] Task initiated on local node
+[2026-12-04T18:28:47.735003Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'getChromDepth_removeTmpDir' launched from master workflow
+[2026-12-04T18:28:47.735629Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'mergeLocusGraph' from master workflow
+[2026-12-04T18:28:47.739505Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:mergeLocusGraph] Task initiated on local node
+[2026-12-04T18:28:47.799416Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'mergeLocusGraph' launched from master workflow
+[2026-12-04T18:28:47.799994Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'removeTmpDir' from master workflow
+[2026-12-04T18:28:47.803880Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:removeTmpDir] Task initiated on local node
+[2026-12-04T18:28:47.863847Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'removeTmpDir' launched from master workflow
+[2026-12-04T18:28:47.864415Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'locusGraphStats' from master workflow
+[2026-12-04T18:28:47.868185Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:locusGraphStats] Task initiated on local node
+[2026-12-04T18:28:47.928221Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'locusGraphStats' launched from master workflow
+[2026-12-04T18:28:47.928777Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'checkLocusGraph' from master workflow
+[2026-12-04T18:28:47.932675Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:checkLocusGraph] Task initiated on local node
+[2026-12-04T18:28:47.992654Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'checkLocusGraph' launched from master workflow
+[2026-12-04T18:28:47.993213Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'makeHyGenDir' from master workflow
+[2026-12-04T18:28:47.997081Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:makeHyGenDir] Task initiated on local node
+[2026-12-04T18:28:48.057095Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'makeHyGenDir' launched from master workflow
+[2026-12-04T18:28:48.057732Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'generateCandidateSV_0000' from master workflow
+[2026-12-04T18:28:48.061699Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:generateCandidateSV_0000] Task initiated on local node
+[2026-12-04T18:28:48.171681Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'generateCandidateSV_0000' launched from master workflow
+[2026-12-04T18:28:48.172243Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching sub-workflow task: 'sortEdgeRuntimeLogsInputList' from master workflow
+[2026-12-04T18:28:48.172572Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:sortEdgeRuntimeLogsInputList] Starting task specification for sub-workflow
+[2026-12-04T18:28:48.172963Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'fixVcfHeader_sortCandidateSV' from master workflow
+[2026-12-04T18:28:48.173772Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:sortEdgeRuntimeLogsInputList] Finished task specification for sub-workflow
+[2026-12-04T18:28:48.174446Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed sub-workflow task: 'sortEdgeRuntimeLogsInputList' launched from master workflow
+[2026-12-04T18:28:48.177120Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:fixVcfHeader_sortCandidateSV] Task initiated on local node
+[2026-12-04T18:28:48.238608Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'fixVcfHeader_sortCandidateSV' launched from master workflow
+[2026-12-04T18:28:48.239095Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching sub-workflow task: 'sortCandidateSVInputList' from master workflow
+[2026-12-04T18:28:48.239369Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:sortCandidateSVInputList] Starting task specification for sub-workflow
+[2026-12-04T18:28:48.239764Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'sortEdgeRuntimeLogs' from master workflow
+[2026-12-04T18:28:48.240503Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:sortCandidateSVInputList] Finished task specification for sub-workflow
+[2026-12-04T18:28:48.241261Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed sub-workflow task: 'sortCandidateSVInputList' launched from master workflow
+[2026-12-04T18:28:48.243940Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:sortEdgeRuntimeLogs] Task initiated on local node
+[2026-12-04T18:28:48.305384Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'sortEdgeRuntimeLogs' launched from master workflow
+[2026-12-04T18:28:48.305881Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'sort_sortCandidateSV' from master workflow
+[2026-12-04T18:28:48.309759Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:sort_sortCandidateSV] Task initiated on local node
+[2026-12-04T18:28:48.369767Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'sort_sortCandidateSV' launched from master workflow
+[2026-12-04T18:28:48.370256Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'extractSmallIndels' from master workflow
+[2026-12-04T18:28:48.374264Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:extractSmallIndels] Task initiated on local node
+[2026-12-04T18:28:48.434195Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'extractSmallIndels' launched from master workflow
+[2026-12-04T18:28:48.434707Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'extractSmallIndels_tabix' from master workflow
+[2026-12-04T18:28:48.438593Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:extractSmallIndels_tabix] Task initiated on local node
+[2026-12-04T18:28:48.498627Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'extractSmallIndels_tabix' launched from master workflow
+[2026-12-04T18:28:48.499096Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'fixVcfHeader_sortDiploidSV' from master workflow
+[2026-12-04T18:28:48.502975Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:fixVcfHeader_sortDiploidSV] Task initiated on local node
+[2026-12-04T18:28:48.562997Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'fixVcfHeader_sortDiploidSV' launched from master workflow
+[2026-12-04T18:28:48.563429Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching sub-workflow task: 'sortDiploidSVInputList' from master workflow
+[2026-12-04T18:28:48.563703Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:sortDiploidSVInputList] Starting task specification for sub-workflow
+[2026-12-04T18:28:48.564055Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'tabix_sortCandidateSV' from master workflow
+[2026-12-04T18:28:48.564940Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:sortDiploidSVInputList] Finished task specification for sub-workflow
+[2026-12-04T18:28:48.565668Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed sub-workflow task: 'sortDiploidSVInputList' launched from master workflow
+[2026-12-04T18:28:48.568273Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:tabix_sortCandidateSV] Task initiated on local node
+[2026-12-04T18:28:48.629659Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'tabix_sortCandidateSV' launched from master workflow
+[2026-12-04T18:28:48.630100Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'sort_sortDiploidSV' from master workflow
+[2026-12-04T18:28:48.634033Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:sort_sortDiploidSV] Task initiated on local node
+[2026-12-04T18:28:48.744111Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'sort_sortDiploidSV' launched from master workflow
+[2026-12-04T18:28:48.744543Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Launching command task: 'tabix_sortDiploidSV' from master workflow
+[2026-12-04T18:28:48.748494Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskRunner:tabix_sortDiploidSV] Task initiated on local node
+[2026-12-04T18:28:48.808483Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [TaskManager] Completed command task: 'tabix_sortDiploidSV' launched from master workflow
+[2026-12-04T18:28:49.525784Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Manta workflow successfully completed.
+[2026-12-04T18:28:49.525784Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] 
+[2026-12-04T18:28:49.525784Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] 	workflow version: 1.6.0
+[2026-12-04T18:28:49.525960Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] 
+[2026-12-04T18:28:49.526110Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Workflow successfully completed all tasks
+[2026-12-04T18:28:49.526259Z] [hydra-n12.ipa.icgbio.ru] [469902_1] [WorkflowRunner] Elapsed time for full workflow: 2 sec

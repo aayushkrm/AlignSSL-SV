@@ -1,0 +1,11 @@
+purpose=engineering_fixture_only
+job_id=1655258
+slurm_state=FAILED
+slurm_exit_code=1:0
+elapsed=00:03:23
+node=hydra-n12
+script_sha256=55ac4f3bd41af812c4de3f3a2fdf5889679fd8e942b90c54ecb0755f35e6a608
+observed_cause=synthetic fixture had 32 high-confidence read pairs; Manta requires at least 100 to estimate pair orientation
+signal53_event=not_recorded
+interpretation=fixture design error; this attempt does not explain the earlier signal 53 failures
+raw_evidence=events.tsv,manta-pyflow-stderr.log,manta-workflow.log,sacct.txt,slurm.out
