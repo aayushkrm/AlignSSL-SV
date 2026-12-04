@@ -21,7 +21,9 @@ An [independent reviewer](docs/research/2026-12-05-independent-pilot-review.md)
 recommends a bounded Manta diagnostic before any full scan. A [cluster check](docs/research/2026-12-05-cluster-check.md) found an empty
 account queue and an unresolved BAM reference. A [high-impact design review](docs/research/2026-12-05-manta-headroom-design.md)
 clarifies the upper-bound stop rule and shows why the old 84 count is not the
-final denominator. Literature review is in progress.
+final denominator. A [literature update](docs/research/2026-12-05-short-read-literature-update.md)
+identifies SCARD as an additional short-read comparator to assess if the
+initial headroom test warrants a wider comparison.
 
 ## 2026-09-22 research restart
 
