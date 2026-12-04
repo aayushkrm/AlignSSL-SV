@@ -8,6 +8,18 @@ context only. It is not the foundation for new work.
 
 ## Verified and planned
 
+Current direction (2026-12-05): test whether blind short-read deletion
+proposals can recover supported difficult-region alleles beyond strong callers
+and a donor-excluded catalog at a fixed review budget. This is an exploratory
+HG002 development study, not a proven method or publication result. The first
+gate is a Manta emitted-candidate headroom diagnostic, subject to validated
+inputs, controls and matching. The [research decision](https://github.com/aayushkrm/AlignSSL-SV/blob/research/genotype-confidence-contracts-20261001/docs/research/2026-12-05-manta-headroom-design.md)
+describes its stop rule and limits. The fixed [gene territory](https://github.com/aayushkrm/AlignSSL-SV/tree/research/genotype-confidence-contracts-20261001/results/cmrg_gene_territory_20261205_run01)
+places 390 of 395 roster names; five remain unplaced. Pinned public NovaSeq
+FASTQs are being staged on the cluster with checksum verification. No new
+caller result is available. See [PROGRESS.md](https://github.com/aayushkrm/AlignSSL-SV/blob/research/genotype-confidence-contracts-20261001/PROGRESS.md)
+for current jobs and research records.
+
 Latest research check (2026-11-22 UTC): a public CloneSeq-SV table audit found
 matching SV and SNV specimen-time keys for 23 of 24 patients. All 12
 author-listed plasma-WGS specimens also match both count-table keys, across
@@ -29,8 +41,8 @@ and [literature update](https://github.com/aayushkrm/AlignSSL-SV/blob/research/g
 A separate [input check](https://github.com/aayushkrm/AlignSSL-SV/tree/research/genotype-confidence-contracts-20261001/results/hg002_illumina_header_20261122_run01)
 verified indexed access to a public HG002 30× NovaSeq GRCh38 BAM. It provides
 one input for testing whether blind proposals recover supported SVs beyond
-existing callers and catalogs. The project's next experimental direction is
-under review.
+existing callers and catalogs. Exact mapping-reference provenance remains
+unverified; a fresh alignment from pinned FASTQs is being prepared.
 
 Earlier interoperability review (2026-11-05 UTC): a case-only change to BND mate-contig names in
 one public COLO829 file changes native comparator output. The independent
