@@ -32,6 +32,14 @@ final denominator. A [literature update](docs/research/2026-12-05-short-read-lit
 identifies SCARD as an additional short-read comparator to assess if the
 initial headroom test warrants a wider comparison.
 
+### BWA reproducibility check
+
+Cluster job `1657510` rebuilds BWA from the pinned source commit in a fresh
+directory and compares stripped binaries with the existing setup. It does
+not rebuild the index or run alignment. The result is pending; inspect SLURM
+and retained logs before any retry. The workflow and runtime-library review
+gates still apply even if the binaries match.
+
 ### FASTQ pair-order check
 
 Cluster job `1656717` checks the staged FASTQ pair record by record using
