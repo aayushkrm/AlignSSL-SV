@@ -52,7 +52,9 @@ an engineering control, not a biological result. SLURM reported exit 0 after
 16 seconds, but its assessment reported FAIL: neither the positive candidate
 nor scored VCF contained the planted deletion. The cause is unresolved; the
 zero exit code does not mean the control passed. The [saved assessment](results/manta_synthetic_deletion_positive_control_20261205_run01/job_1656715/)
-retains this outcome. Its workspace is
+retains this outcome. An [independent review](docs/research/2026-12-05-manta-positive-control-review.md)
+identified high-depth filtering as a plausible cause. Separate exome-mode
+diagnostic job `1656716` tests that hypothesis. Its workspace is
 `/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01`; inspect SLURM and
 retained logs before retrying.
 
