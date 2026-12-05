@@ -30,9 +30,10 @@ initial headroom test warrants a wider comparison.
 Cluster job `1656717` checks the staged FASTQ pair record by record using
 [the committed checker](cluster/check_hg002_fastq_pairs_20261205.c) and
 [batch script](cluster/validate_hg002_pair_order_20261205.sbatch). The
-checker passed seven synthetic tests. The live job has not yet established
-that the real read names and counts match; inspect SLURM and retained logs
-before retrying. It does not align reads or evaluate variants.
+checker passed seven synthetic tests. Job `1656717` completed with exit 0;
+all 355,791,257 paired records matched by name and order, and both read-length
+ranges were 151–151 bp. The [receipt](results/hg002_fastq_pair_check_20261205_run01/)
+does not establish sample identity or evaluate variants.
 
 ### Reference and tool setup — 2026-12-05
 
