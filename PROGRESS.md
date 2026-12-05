@@ -27,11 +27,12 @@ initial headroom test warrants a wider comparison.
 
 ### Reference and tool setup — 2026-12-05
 
-Cluster job `1655260` is running in
-`/scratch/igorno-alignssl-del-pilot/setup_20261205` to prepare the specified
-NCBI GRCh38 no-alt reference and BWA 0.7.18 toolchain. A partial reference
-download was observed; completion, source checksums, and tool validation are
-not yet established. No alignment job has been submitted. An [independent workflow review](docs/research/2026-12-05-alignment-workflow-review.md)
+Cluster job `1655260` completed in 1:18:09 with exit 0 in
+`/scratch/igorno-alignssl-del-pilot/setup_20261205`. Its manifest reports an
+NCBI GRCh38 no-alt reference and BWA 0.7.18 index; the build version includes
+`-dirty`, and independent source, binary and runtime verification remain
+open. SLURM completion alone does not establish these artifacts are valid.
+No alignment job has been submitted. An [independent workflow review](docs/research/2026-12-05-alignment-workflow-review.md)
 found execution and provenance blockers; fixes and re-review are required.
 Inspect the live job and setup status before retrying or launching dependent work.
 
