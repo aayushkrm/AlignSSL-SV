@@ -41,6 +41,13 @@ the build-ID section. The [receipt](results/hg002_bwa_rebuild_20261206_run01/)
 does not prove index provenance or pin future runtime libraries. No alignment
 was run, and the workflow review gates still apply.
 
+### BWA index smoke check
+
+The [reference-derived one-read check](results/hg002_bwa_index_smoke_20261206_run01/)
+first exhausted 4 GiB (job `1657511`); a 16 GiB retry `1657512` mapped the
+sequence to the expected position. This is a narrow infrastructure check,
+not full index validation or a biological result.
+
 ### FASTQ pair-order check
 
 Cluster job `1656717` checks the staged FASTQ pair record by record using
