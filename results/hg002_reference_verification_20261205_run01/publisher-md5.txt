@@ -1,0 +1,1 @@
+/scratch/igorno-alignssl-del-pilot/setup_20261205/reference/GCA_000001405.15_GRCh38_no_alt_analysis_set.fna.gz: OK
