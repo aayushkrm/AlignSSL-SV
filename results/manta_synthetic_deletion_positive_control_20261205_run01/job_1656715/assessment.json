@@ -1,0 +1,41 @@
+{
+  "outputs": {
+    "positive_candidate": {
+      "deletion_records": 0,
+      "exact_ground_truth_deletion_emitted": false,
+      "exact_ground_truth_records": [],
+      "path": "/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656715/outputs/positive/candidate/candidateSV.vcf.gz",
+      "sample_column_count": 0,
+      "total_records": 0
+    },
+    "positive_scored": {
+      "deletion_records": 0,
+      "exact_ground_truth_deletion_emitted": false,
+      "exact_ground_truth_records": [],
+      "path": "/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656715/outputs/positive/scored/diploidSV.vcf.gz",
+      "sample_column_count": 1,
+      "total_records": 0
+    },
+    "reference_candidate": {
+      "deletion_records": 0,
+      "exact_ground_truth_deletion_emitted": false,
+      "exact_ground_truth_records": [],
+      "path": "/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656715/outputs/reference_control/candidate/candidateSV.vcf.gz",
+      "sample_column_count": 0,
+      "total_records": 0
+    },
+    "reference_scored": {
+      "deletion_records": 0,
+      "exact_ground_truth_deletion_emitted": false,
+      "exact_ground_truth_records": [],
+      "path": "/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656715/outputs/reference_control/scored/diploidSV.vcf.gz",
+      "sample_column_count": 1,
+      "total_records": 0
+    }
+  },
+  "overall_control_pass": false,
+  "positive_deletion_emitted_in_candidate_or_scored": false,
+  "purpose": "synthetic_engineering_positive_control_only",
+  "reference_control_has_no_exact_deletion": true,
+  "scientific_claims": "none"
+}

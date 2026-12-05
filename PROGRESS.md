@@ -48,8 +48,11 @@ v1.0 catalog construction chain remain to be verified before a novelty claim.
 The separate synthetic Manta positive-control job `1656715` was submitted
 from commit `ea75600` after fixing reverse-strand SAM sequence orientation.
 It compares a 600-bp planted deletion with a reference-only sample; this is
-an engineering control, not a biological result. The job was running at
-submission check. Its workspace is
+an engineering control, not a biological result. SLURM reported exit 0 after
+16 seconds, but its assessment reported FAIL: neither the positive candidate
+nor scored VCF contained the planted deletion. The cause is unresolved; the
+zero exit code does not mean the control passed. The [saved assessment](results/manta_synthetic_deletion_positive_control_20261205_run01/job_1656715/)
+retains this outcome. Its workspace is
 `/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01`; inspect SLURM and
 retained logs before retrying.
 

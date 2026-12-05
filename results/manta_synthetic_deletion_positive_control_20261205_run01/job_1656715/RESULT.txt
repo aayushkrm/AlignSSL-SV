@@ -1,0 +1,16 @@
+purpose=synthetic_engineering_positive_control_only
+scientific_claims=none
+job_id=1656715
+node=hydra-n12.ipa.icgbio.ru
+caller=Manta 1.6.0
+reference=deterministic_synthetic_chrFixture_200000bp
+positive_deletion=chrFixture:100001-100600_1based_closed_length_600bp
+positive_deletion_pairs=100
+reference_control_deletion_pairs=0
+resource_cpus=1
+resource_mem=4096
+positive_candidate_exact_deletion=false
+positive_scored_exact_deletion=false
+reference_candidate_exact_deletion=false
+reference_scored_exact_deletion=false
+control_status=FAIL
