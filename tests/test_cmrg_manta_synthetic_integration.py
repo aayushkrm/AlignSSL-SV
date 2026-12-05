@@ -29,3 +29,26 @@ def test_retained_manta_literal_deletion_and_control():
             assert row[6] == 'PASS'
             assert genotype_deletion_presence(row[9].split(':')[0], alleles, target_allele_index=1).presence == 'present'
         assert records(ROOT / 'outputs/reference_control' / stage / name) == []
+
+
+def test_synthetic_candidate_match_cannot_bypass_missing_real_gates():
+    from analysis.cmrg_matching_primitives import (
+        DeletionCall, EvaluationGates, MatchEdge, TruthAllele, evaluate_deletion_group_bounds,
+    )
+
+    rows = records(ROOT / 'outputs/positive/candidate/candidateSV.vcf.gz')
+    assert len(rows) == 1
+    fixture = json.loads((ROOT / 'fixture/truth.json').read_text())
+    ref = ''.join(random.Random(fixture['reference']['seed']).choices('ACGT', k=fixture['reference']['length_bp']))
+    row = rows[0]
+    parsed = parse_literal_deletions(int(row[1]), row[3], row[4], ref)[0]
+    expected = (fixture['deletion']['start0'], fixture['deletion']['end0'])
+    assert parsed.status == 'deletion' and parsed.interval == expected
+    truth = (TruthAllele('planted-deletion', 'synthetic-group'),)
+    calls = (DeletionCall('candidate', True, False, False),)
+    edges = (MatchEdge('planted-deletion', 'candidate', 'exact'),)
+    gates = EvaluationGates(False, False, True, False, False, False, 0, 0)
+    result = evaluate_deletion_group_bounds(truth, calls, edges, stage='candidate', gates=gates)
+    assert result.lower_missed_groups == 0
+    assert result.upper_missed_groups == 0
+    assert result.decision == 'inconclusive'
