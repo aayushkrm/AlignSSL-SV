@@ -25,6 +25,15 @@ final denominator. A [literature update](docs/research/2026-12-05-short-read-lit
 identifies SCARD as an additional short-read comparator to assess if the
 initial headroom test warrants a wider comparison.
 
+### FASTQ pair-order check
+
+Cluster job `1656717` checks the staged FASTQ pair record by record using
+[the committed checker](cluster/check_hg002_fastq_pairs_20261205.c) and
+[batch script](cluster/validate_hg002_pair_order_20261205.sbatch). The
+checker passed seven synthetic tests. The live job has not yet established
+that the real read names and counts match; inspect SLURM and retained logs
+before retrying. It does not align reads or evaluate variants.
+
 ### Reference and tool setup — 2026-12-05
 
 Cluster job `1655260` completed in 1:18:09 with exit 0 in
