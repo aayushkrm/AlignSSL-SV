@@ -49,3 +49,25 @@ the checked-out source found a clean tracked worktree and confirmed that
 commit `79b230de48c74156f9d3c26795a360fc5a2d5d3b`. Thus the string alone is
 not evidence of a modified checkout. This observation does not independently
 prove the binary's build provenance or its runtime-library identity.
+
+## Revised packet review — 6 December
+
+A separate `gpt-6.1-terra` agent requested at high effort reviewed the
+uncommitted attempt02 packet. Backend routing is not independently attested.
+It found four remaining gates before alignment:
+
+- The runner passes literal tabs to `bwa mem -R`; the pinned BWA requires
+  escaped `\\t` sequences. Keep literal tabs only for the SAM-header check.
+- Hashing staged scripts does not prove which batch scripts SLURM executed.
+  Compare scheduler-stored script digests for setup and alignment jobs.
+- FASTQ validation and BWA reopen mutable paths. Bind the input bytes across
+  validation and alignment, or explicitly characterize any residual gap.
+- A failure between creating a global claim and writing its owner can leave an
+  ownerless claim. Document conservative scheduler-verified recovery.
+
+The review found that the earlier empty-directory error, fresh setup artifacts,
+samtools/runtime identity checks, paired-read checking, separate attempts,
+post-claim completion check and pre-created SLURM log directories were
+addressed in the revised packet. Synthetic pair-check tests passed; the
+reviewer did not run the cluster workflow. These findings are being corrected
+and require re-review before alignment.
