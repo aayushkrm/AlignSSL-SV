@@ -41,7 +41,9 @@ Cluster job `1655260` completed in 1:18:09 with exit 0 in
 NCBI GRCh38 no-alt reference and BWA 0.7.18 index. The checked-out source at
 the pinned commit itself contains the `-dirty` version literal; binary and
 runtime verification remain open. SLURM completion alone does not establish these artifacts are valid.
-No alignment job has been submitted. An [independent workflow review](docs/research/2026-12-05-alignment-workflow-review.md)
+Separate verification job `1656719` is checking the publisher MD5, gzip
+stream against the unpacked FASTA, setup artifact hashes and recorded tool
+state. It is not yet complete. No alignment job has been submitted. An [independent workflow review](docs/research/2026-12-05-alignment-workflow-review.md)
 found execution and provenance blockers; fixes and re-review are required.
 Inspect the live job and setup status before retrying or launching dependent work.
 
