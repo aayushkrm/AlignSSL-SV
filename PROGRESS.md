@@ -68,6 +68,13 @@ checks runtime plumbing only; it does not explain the earlier signal-53 events
 or establish caller sensitivity. The fixture scratch expires 2026-12-19
 01:14:20 cluster time.
 
+### Adaptive reference adapter — 2026-12-05
+
+The [adapter review](docs/research/2026-12-05-reference-adapter-review.md)
+found and verified fixes for incomplete flanks and conservative boundary
+handling. Eleven synthetic tests passed; the adapter has not scored real
+truth data.
+
 ### VCF record primitives — 2026-12-05
 
 Synthetic-only literal VCF parsing and target-specific GT checks were added.
