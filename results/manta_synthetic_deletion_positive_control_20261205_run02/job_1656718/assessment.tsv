@@ -1,0 +1,5 @@
+output	total_records	deletion_records	exact_truth_emitted
+positive_candidate	1	1	true
+positive_scored	1	1	true
+reference_candidate	0	0	false
+reference_scored	0	0	false

@@ -1,0 +1,43 @@
+{
+  "coordinate_system": "0-based half-open for start0/end0",
+  "deletion": {
+    "contig": "chrFixture",
+    "deleted_interval_1based_closed": [
+      100001,
+      100600
+    ],
+    "end0": 100600,
+    "expected_vcf_end": 100600,
+    "expected_vcf_pos": 100000,
+    "expected_vcf_svlen": -600,
+    "left_anchor_lengths_bp": [
+      40,
+      110
+    ],
+    "length_bp": 600,
+    "start0": 100000,
+    "supporting_alignment_cigar_pattern": "<left>M600D<right>M",
+    "supporting_read_length": 150
+  },
+  "generation_note": "SAM alignments are generated directly from deterministic synthetic haplotypes; this fixture does not use a read aligner.",
+  "positive_sample": {
+    "background_pairs": 20000,
+    "deletion_pairs": 20,
+    "genotype_design": "approximately_heterozygous_reference_and_deletion_molecules",
+    "name": "positive_fixture",
+    "reference_pairs_near_locus": 20
+  },
+  "purpose": "synthetic_engineering_positive_control_only",
+  "reference": {
+    "contig": "chrFixture",
+    "length_bp": 200000,
+    "seed": 530055
+  },
+  "reference_control": {
+    "background_pairs": 20000,
+    "deletion_pairs": 0,
+    "name": "reference_control",
+    "reference_pairs_near_locus": 40
+  },
+  "scientific_claims": "none"
+}
