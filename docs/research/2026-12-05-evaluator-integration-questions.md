@@ -28,8 +28,10 @@ scoring; they are not results.
 The earlier design calls for ten junction-supported positive controls and
 ten callable repeat-matched reference controls before real-data scoring.
 Synthetic examples are necessary software checks, but they do not substitute
-for those data controls. The completed empty-output Manta fixture checks
-runtime plumbing, not sensitivity to a planted deletion. A planted-positive
-fixture and the real-data control selection still need specifications and
-validation. See [headroom design](2026-12-05-manta-headroom-design.md) and
-[independent review](2026-12-05-independent-pilot-review.md).
+for those data controls. After this integration review, a [planted-positive
+fixture](../../results/manta_synthetic_deletion_positive_control_20261205_run02/)
+produced the designed event in candidate and scored outputs. Its [independent
+review](2026-12-05-manta-control-independent-review.md) identified metadata
+and automated-check limitations. That fixture checks one constructed case;
+the real-data controls still need selection and validation. See [headroom
+design](2026-12-05-manta-headroom-design.md) and [independent review](2026-12-05-independent-pilot-review.md).
