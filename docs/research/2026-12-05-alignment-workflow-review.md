@@ -40,3 +40,12 @@ The locally retained initial setup script and the author's submission receipt
 record the same digest. This checks the scheduler-stored script bytes; it does
 not establish that setup artifacts or dependent executable libraries are
 valid. The independent review blockers still apply before alignment.
+
+## BWA version-string observation
+
+The finished setup manifest records `0.7.18-r1243-dirty`. A read-only check of
+the checked-out source found a clean tracked worktree and confirmed that
+`git show HEAD:main.c` itself contains the same `-dirty` version literal at
+commit `79b230de48c74156f9d3c26795a360fc5a2d5d3b`. Thus the string alone is
+not evidence of a modified checkout. This observation does not independently
+prove the binary's build provenance or its runtime-library identity.

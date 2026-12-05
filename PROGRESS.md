@@ -38,9 +38,9 @@ before retrying. It does not align reads or evaluate variants.
 
 Cluster job `1655260` completed in 1:18:09 with exit 0 in
 `/scratch/igorno-alignssl-del-pilot/setup_20261205`. Its manifest reports an
-NCBI GRCh38 no-alt reference and BWA 0.7.18 index; the build version includes
-`-dirty`, and independent source, binary and runtime verification remain
-open. SLURM completion alone does not establish these artifacts are valid.
+NCBI GRCh38 no-alt reference and BWA 0.7.18 index. The checked-out source at
+the pinned commit itself contains the `-dirty` version literal; binary and
+runtime verification remain open. SLURM completion alone does not establish these artifacts are valid.
 No alignment job has been submitted. An [independent workflow review](docs/research/2026-12-05-alignment-workflow-review.md)
 found execution and provenance blockers; fixes and re-review are required.
 Inspect the live job and setup status before retrying or launching dependent work.
@@ -70,7 +70,9 @@ all alleles. The fixture remains invalid. A separately committed
 with uniform background and varied fragment lengths completed as job
 `1656718`: the planted deletion was emitted in candidate and scored VCFs,
 with an exact synthetic-reference sequence check; the reference-only VCFs
-were empty. This is an engineering check, not real-genome performance. The
+were empty. An [independent review](docs/research/2026-12-05-manta-control-independent-review.md)
+confirmed the narrow outcome and identified two incorrect metadata fields and
+a weak automated pass rule. This is an engineering check, not real-genome performance. The
 original workspace is
 `/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01`; inspect SLURM and
 retained logs before retrying.
