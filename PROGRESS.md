@@ -43,6 +43,16 @@ evidence that HG002 was held out from the proposed HPRC graph. Its parents
 are absent from the inspected roster. Extended-family exclusion and the exact
 v1.0 catalog construction chain remain to be verified before a novelty claim.
 
+### Planted synthetic deletion control
+
+The separate synthetic Manta positive-control job `1656715` was submitted
+from commit `ea75600` after fixing reverse-strand SAM sequence orientation.
+It compares a 600-bp planted deletion with a reference-only sample; this is
+an engineering control, not a biological result. The job was running at
+submission check. Its workspace is
+`/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01`; inspect SLURM and
+retained logs before retrying.
+
 ### Manta runtime fixture — 2026-12-05
 
 An [instrumented synthetic fixture](results/manta_signal53_diagnostic_20261205_run01/RESULT.md)
