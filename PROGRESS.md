@@ -65,7 +65,10 @@ retains this outcome. An [independent review](docs/research/2026-12-05-manta-pos
 identified high-depth filtering as a plausible cause. Separate exome-mode
 diagnostic job `1656716` failed during candidate scoring: the graph had 100
 deletion-CIGAR observations but Manta reported zero spanning likelihood for
-all alleles. The fixture remains invalid. Its workspace is
+all alleles. The fixture remains invalid. A separately committed
+[revised synthetic fixture](results/manta_synthetic_deletion_positive_control_20261205_run02/)
+with uniform background and varied fragment lengths was submitted as job
+`1656718`; its outcome is not yet known. The original workspace is
 `/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01`; inspect SLURM and
 retained logs before retrying.
 
