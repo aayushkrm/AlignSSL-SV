@@ -1,6 +1,6 @@
 # AlignSSL-SV — Progress Tracker & Checkpoint
 
-_Last updated: **2026-12-05** (earlier milestones retain their recorded dates). The research-restart section immediately below
+_Last updated: **2026-12-06** (earlier milestones retain their recorded dates). The research-restart section immediately below
 is authoritative for the new direction; Part I and Part II retain the
 historical SSL study and its negative result. Maps to the Phase 0–5 plan in
 `docs/project.md`, whose §16 carries the historical audit outcome._
@@ -8,6 +8,13 @@ historical SSL study and its negative result. Maps to the Phase 0–5 plan in
 **Legend:** ✅ done & verified · 🟡 in progress · ⬜ not started · ⚠️ decision/caveat for you
 
 ---
+
+## 2026-12-06 continuation
+
+An [independent scientific review](docs/research/2026-12-06-headroom-scientific-review.md)
+found that matching ambiguity, incomplete track joins, locus grouping and
+caller-region edges could make the early-stop upper bound too small. No
+end-to-end headroom result is yet valid. HG002 remains development data.
 
 ## 2026-12-05 continuation
 
