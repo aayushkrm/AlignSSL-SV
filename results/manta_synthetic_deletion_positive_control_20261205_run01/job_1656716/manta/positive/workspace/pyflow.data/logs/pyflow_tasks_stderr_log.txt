@@ -1,0 +1,173 @@
+[2026-12-05T09:11:34.656699Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:getAlignmentStats_makeTmpDir] Task: 'getAlignmentStats_makeTmpDir' exit code: '0'
+[2026-12-05T09:11:34.658208Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:getAlignmentStats_makeTmpDir] Task: 'getAlignmentStats_makeTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:34.737323Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [getAlignmentStats_generateStats_000] WARNING: read pair statistics did not converge for read group '' in bam file '/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/fixture/positive.bam
+[2026-12-05T09:11:34.738594Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [getAlignmentStats_generateStats_000] 	Total high-confidence read pairs (FR) used for insert size estimation: 356
+[2026-12-05T09:11:34.739376Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [getAlignmentStats_generateStats_000] 	Total sampled reads: 912
+[2026-12-05T09:11:34.740190Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [getAlignmentStats_generateStats_000] 	Total sampled paired reads: 912
+[2026-12-05T09:11:34.741034Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [getAlignmentStats_generateStats_000] 	Total sampled paired reads passing MAPQ filter: 912
+[2026-12-05T09:11:34.741794Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [getAlignmentStats_generateStats_000] 	Total sampled high-confidence read pairs passing all filters: 356
+[2026-12-05T09:11:34.742579Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [getAlignmentStats_generateStats_000] 
+[2026-12-05T09:11:34.745005Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:getAlignmentStats_generateStats_000] Task: 'getAlignmentStats_generateStats_000' exit code: '0'
+[2026-12-05T09:11:34.747561Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:getAlignmentStats_generateStats_000] Task: 'getAlignmentStats_generateStats_000' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:34.830221Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:getAlignmentStats_mergeStats] Task: 'getAlignmentStats_mergeStats' exit code: '0'
+[2026-12-05T09:11:34.832067Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:getAlignmentStats_mergeStats] Task: 'getAlignmentStats_mergeStats' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:34.883212Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:getAlignmentStats_removeTmpDir] Task: 'getAlignmentStats_removeTmpDir' exit code: '0'
+[2026-12-05T09:11:34.885060Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:getAlignmentStats_removeTmpDir] Task: 'getAlignmentStats_removeTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:34.947442Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:makeGraphTmpDir] Task: 'makeGraphTmpDir' exit code: '0'
+[2026-12-05T09:11:34.949090Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:makeGraphTmpDir] Task: 'makeGraphTmpDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:35.048904Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:makeLocusGraph_chromId_000_chrFixture_0000] Task: 'makeLocusGraph_chromId_000_chrFixture_0000' exit code: '0'
+[2026-12-05T09:11:35.050758Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:makeLocusGraph_chromId_000_chrFixture_0000] Task: 'makeLocusGraph_chromId_000_chrFixture_0000' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:35.140885Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:summarizeStats] Task: 'summarizeStats' exit code: '0'
+[2026-12-05T09:11:35.142659Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:summarizeStats] Task: 'summarizeStats' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:35.213921Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:mergeLocusGraph] Task: 'mergeLocusGraph' exit code: '0'
+[2026-12-05T09:11:35.215786Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:mergeLocusGraph] Task: 'mergeLocusGraph' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:35.275697Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:checkLocusGraph] Task: 'checkLocusGraph' exit code: '0'
+[2026-12-05T09:11:35.277681Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:checkLocusGraph] Task: 'checkLocusGraph' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:35.339709Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:locusGraphStats] Task: 'locusGraphStats' exit code: '0'
+[2026-12-05T09:11:35.341504Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:locusGraphStats] Task: 'locusGraphStats' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:35.395547Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:makeHyGenDir] Task: 'makeHyGenDir' exit code: '0'
+[2026-12-05T09:11:35.398376Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:makeHyGenDir] Task: 'makeHyGenDir' complete. elapsedSec: 0 elapsedCoreSec: 0
+[2026-12-05T09:11:35.530175Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] FATAL_ERROR: 2026-Dec-05 16:11:35 /opt/conda/conda-bld/manta_1738674538883/work/src/c++/lib/applications/GenerateSVCandidates/SVScorer.cpp(301): Throw in function addConservativeSpanningPairSupport
+[2026-12-05T09:11:35.531395Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] Dynamic exception type: boost::wrapexcept<illumina::common::GeneralException>
+[2026-12-05T09:11:35.532170Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] std::exception::what: Spanning likelihood is zero for all alleles. Fragment: FRAGMENT_START
+[2026-12-05T09:11:35.533023Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1: readinfo isScanned: 1 isAnchored: 1 isTier2Anchored: 1 isShadow: 0 mapq: 60 size: 150
+[2026-12-05T09:11:35.533792Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2: readinfo isScanned: 1 isAnchored: 1 isTier2Anchored: 1 isShadow: 0 mapq: 60 size: 150
+[2026-12-05T09:11:35.534573Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] +++++++++++ALT
+[2026-12-05T09:11:35.535300Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP1: isFrag: 0 fragProb: 0
+[2026-12-05T09:11:35.536060Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:11:35.536850Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: -309.271
+[2026-12-05T09:11:35.537606Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP2: isFrag: 0 fragProb: 0
+[2026-12-05T09:11:35.538442Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:11:35.539245Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: -309.271
+[2026-12-05T09:11:35.540042Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] +++++++++++REF
+[2026-12-05T09:11:35.540839Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP1: isFrag: 1 fragProb: 0
+[2026-12-05T09:11:35.541633Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:11:35.542388Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 1 isTier2SplitSupport: 1 splitEvidence: 0.657718 splitLnLhood: -0.110047
+[2026-12-05T09:11:35.543235Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP2: isFrag: 0 fragProb: 0
+[2026-12-05T09:11:35.544035Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:11:35.544849Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: -276.91
+[2026-12-05T09:11:35.545622Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] FRAGMENT_END
+[2026-12-05T09:11:35.546495Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:11:35.547166Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] [processEdge(int, GSCOptions const&, SVLocusSet const&, std::vector<EdgeThreadLocalData, std::allocator<EdgeThreadLocalData> >&, EdgeInfo)::current_edge_info*] = Exception caught in thread 0 while processing graph edge: edgeinfo locus:node1:node2: 0:0:1
+[2026-12-05T09:11:35.547958Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node1:LocusNode: GenomeInterval: 0:[99980,100020) n_edges: 1 out_count: 300 evidence: [99890,100710)
+[2026-12-05T09:11:35.548754Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	EdgeTo: 1 out_count: 300
+[2026-12-05T09:11:35.549501Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node1:EndUserGenomeInterval: chrFixture:99981-100020
+[2026-12-05T09:11:35.550201Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node2:LocusNode: GenomeInterval: 0:[100580,100620) n_edges: 1 out_count: 300 evidence: [100580,100620)
+[2026-12-05T09:11:35.550982Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	EdgeTo: 0 out_count: 300
+[2026-12-05T09:11:35.551703Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node2:EndUserGenomeInterval: chrFixture:100581-100620
+[2026-12-05T09:11:35.552428Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:11:35.553184Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] [SVScorer::scoreSV(SVCandidateSetData const&, std::vector<SVCandidateAssemblyData, std::allocator<SVCandidateAssemblyData> > const&, SVMultiJunctionCandidate const&, std::vector<SVId, std::allocator<SVId> > const&, std::vector<bool, std::allocator<bool> > const&, bool, bool, std::vector<SVModelScoreInfo, std::allocator<SVModelScoreInfo> >&, SVModelScoreInfo&, bool&, SVEvidenceWriterData&)::scoring_candidate_info*] = Exception caught while attempting to score SVCandidate:
+[2026-12-05T09:11:35.553885Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	isImprecise?: 0
+[2026-12-05T09:11:35.554624Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	forwardTranscriptStrandReadCount: 0 ; reverseTranscriptStrandReadCount: 0
+[2026-12-05T09:11:35.555457Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	index candidate:assemblyAlign:assemblySegment: 0:0:0
+[2026-12-05T09:11:35.556187Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	Alignment: 600D
+[2026-12-05T09:11:35.556899Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	BreakendInsertSeq: 
+[2026-12-05T09:11:35.557680Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	Breakend: GenomeInterval: 0:[99999,100000) RIGHT_OPEN
+[2026-12-05T09:11:35.558475Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	SVBreakendLowResEvidence: pair: 0 local_pair: 0 cigar: 100 softclip: 0 semialign: 0 shadow: 0 split_align: 0 unknown: 0
+[2026-12-05T09:11:35.559296Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:11:35.560122Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	Breakend: GenomeInterval: 0:[100600,100601) LEFT_OPEN
+[2026-12-05T09:11:35.560953Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	SVBreakendLowResEvidence: pair: 0 local_pair: 0 cigar: 100 softclip: 0 semialign: 0 shadow: 0 split_align: 0 unknown: 0
+[2026-12-05T09:11:35.561748Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:11:35.562507Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:11:35.563288Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:11:35.564079Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] cmdline:	/usr/local/libexec/GenerateSVCandidates --threads 1 --align-stats /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/alignmentStats.xml --graph-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svLocusGraph.bin --bin-index 0 --bin-count 1 --max-edge-count 10 --min-candidate-sv-size 8 --min-candidate-spanning-count 3 --min-scored-sv-size 50 --ref /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/fixture/synthetic.fa --candidate-output-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svHyGen/candidateSV.0000.vcf --diploid-output-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svHyGen/diploidSV.0000.vcf --min-qual-score 10 --min-pass-qual-score 20 --min-pass-gt-score 15 --enable-remote-read-retrieval --edge-runtime-log /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svHyGen/edgeRuntimeLog.0000.txt --edge-stats-log /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/results/stats/svCandidateGenerationStats.xml --edge-stats-report /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/results/stats/svCandidateGenerationStats.tsv --align-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/fixture/positive.bam
+[2026-12-05T09:11:35.564826Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] version:	1.6.0
+[2026-12-05T09:11:35.565624Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] buildTime:	2025-02-04T13:14:50.220368Z
+[2026-12-05T09:11:35.566392Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] compiler:	g++-13.3.0
+[2026-12-05T09:11:35.567578Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:generateCandidateSV_0000] Task: 'generateCandidateSV_0000' exit code: '1'
+[2026-12-05T09:13:05.726292Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] FATAL_ERROR: 2026-Dec-05 16:13:05 /opt/conda/conda-bld/manta_1738674538883/work/src/c++/lib/applications/GenerateSVCandidates/SVScorer.cpp(301): Throw in function addConservativeSpanningPairSupport
+[2026-12-05T09:13:05.727450Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] Dynamic exception type: boost::wrapexcept<illumina::common::GeneralException>
+[2026-12-05T09:13:05.728181Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] std::exception::what: Spanning likelihood is zero for all alleles. Fragment: FRAGMENT_START
+[2026-12-05T09:13:05.728954Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1: readinfo isScanned: 1 isAnchored: 1 isTier2Anchored: 1 isShadow: 0 mapq: 60 size: 150
+[2026-12-05T09:13:05.729706Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2: readinfo isScanned: 1 isAnchored: 1 isTier2Anchored: 1 isShadow: 0 mapq: 60 size: 150
+[2026-12-05T09:13:05.730510Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] +++++++++++ALT
+[2026-12-05T09:13:05.731326Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP1: isFrag: 0 fragProb: 0
+[2026-12-05T09:13:05.732141Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:13:05.732892Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: -309.271
+[2026-12-05T09:13:05.733717Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP2: isFrag: 0 fragProb: 0
+[2026-12-05T09:13:05.734500Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:13:05.735304Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: -309.271
+[2026-12-05T09:13:05.736131Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] +++++++++++REF
+[2026-12-05T09:13:05.737014Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP1: isFrag: 1 fragProb: 0
+[2026-12-05T09:13:05.737774Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:13:05.738624Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 1 isTier2SplitSupport: 1 splitEvidence: 0.657718 splitLnLhood: -0.110047
+[2026-12-05T09:13:05.739400Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP2: isFrag: 0 fragProb: 0
+[2026-12-05T09:13:05.740187Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:13:05.741021Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: -276.91
+[2026-12-05T09:13:05.741891Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] FRAGMENT_END
+[2026-12-05T09:13:05.742716Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:13:05.743501Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] [processEdge(int, GSCOptions const&, SVLocusSet const&, std::vector<EdgeThreadLocalData, std::allocator<EdgeThreadLocalData> >&, EdgeInfo)::current_edge_info*] = Exception caught in thread 0 while processing graph edge: edgeinfo locus:node1:node2: 0:0:1
+[2026-12-05T09:13:05.744286Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node1:LocusNode: GenomeInterval: 0:[99980,100020) n_edges: 1 out_count: 300 evidence: [99890,100710)
+[2026-12-05T09:13:05.745132Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	EdgeTo: 1 out_count: 300
+[2026-12-05T09:13:05.745863Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node1:EndUserGenomeInterval: chrFixture:99981-100020
+[2026-12-05T09:13:05.746686Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node2:LocusNode: GenomeInterval: 0:[100580,100620) n_edges: 1 out_count: 300 evidence: [100580,100620)
+[2026-12-05T09:13:05.747504Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	EdgeTo: 0 out_count: 300
+[2026-12-05T09:13:05.748245Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node2:EndUserGenomeInterval: chrFixture:100581-100620
+[2026-12-05T09:13:05.749078Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:13:05.749822Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] [SVScorer::scoreSV(SVCandidateSetData const&, std::vector<SVCandidateAssemblyData, std::allocator<SVCandidateAssemblyData> > const&, SVMultiJunctionCandidate const&, std::vector<SVId, std::allocator<SVId> > const&, std::vector<bool, std::allocator<bool> > const&, bool, bool, std::vector<SVModelScoreInfo, std::allocator<SVModelScoreInfo> >&, SVModelScoreInfo&, bool&, SVEvidenceWriterData&)::scoring_candidate_info*] = Exception caught while attempting to score SVCandidate:
+[2026-12-05T09:13:05.751179Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	isImprecise?: 0
+[2026-12-05T09:13:05.751462Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	forwardTranscriptStrandReadCount: 0 ; reverseTranscriptStrandReadCount: 0
+[2026-12-05T09:13:05.752210Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	index candidate:assemblyAlign:assemblySegment: 0:0:0
+[2026-12-05T09:13:05.753043Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	Alignment: 600D
+[2026-12-05T09:13:05.753870Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	BreakendInsertSeq: 
+[2026-12-05T09:13:05.754723Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	Breakend: GenomeInterval: 0:[99999,100000) RIGHT_OPEN
+[2026-12-05T09:13:05.755455Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	SVBreakendLowResEvidence: pair: 0 local_pair: 0 cigar: 100 softclip: 0 semialign: 0 shadow: 0 split_align: 0 unknown: 0
+[2026-12-05T09:13:05.756276Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:13:05.757049Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	Breakend: GenomeInterval: 0:[100600,100601) LEFT_OPEN
+[2026-12-05T09:13:05.757912Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	SVBreakendLowResEvidence: pair: 0 local_pair: 0 cigar: 100 softclip: 0 semialign: 0 shadow: 0 split_align: 0 unknown: 0
+[2026-12-05T09:13:05.758787Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:13:05.759632Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:13:05.760456Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:13:05.761329Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] cmdline:	/usr/local/libexec/GenerateSVCandidates --threads 1 --align-stats /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/alignmentStats.xml --graph-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svLocusGraph.bin --bin-index 0 --bin-count 1 --max-edge-count 10 --min-candidate-sv-size 8 --min-candidate-spanning-count 3 --min-scored-sv-size 50 --ref /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/fixture/synthetic.fa --candidate-output-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svHyGen/candidateSV.0000.vcf --diploid-output-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svHyGen/diploidSV.0000.vcf --min-qual-score 10 --min-pass-qual-score 20 --min-pass-gt-score 15 --enable-remote-read-retrieval --edge-runtime-log /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svHyGen/edgeRuntimeLog.0000.txt --edge-stats-log /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/results/stats/svCandidateGenerationStats.xml --edge-stats-report /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/results/stats/svCandidateGenerationStats.tsv --align-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/fixture/positive.bam
+[2026-12-05T09:13:05.762164Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] version:	1.6.0
+[2026-12-05T09:13:05.762991Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] buildTime:	2025-02-04T13:14:50.220368Z
+[2026-12-05T09:13:05.763746Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] compiler:	g++-13.3.0
+[2026-12-05T09:13:05.764798Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:generateCandidateSV_0000] Task: 'generateCandidateSV_0000' exit code: '1'
+[2026-12-05T09:14:35.949299Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] FATAL_ERROR: 2026-Dec-05 16:14:35 /opt/conda/conda-bld/manta_1738674538883/work/src/c++/lib/applications/GenerateSVCandidates/SVScorer.cpp(301): Throw in function addConservativeSpanningPairSupport
+[2026-12-05T09:14:35.950896Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] Dynamic exception type: boost::wrapexcept<illumina::common::GeneralException>
+[2026-12-05T09:14:35.951523Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] std::exception::what: Spanning likelihood is zero for all alleles. Fragment: FRAGMENT_START
+[2026-12-05T09:14:35.952265Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1: readinfo isScanned: 1 isAnchored: 1 isTier2Anchored: 1 isShadow: 0 mapq: 60 size: 150
+[2026-12-05T09:14:35.953033Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2: readinfo isScanned: 1 isAnchored: 1 isTier2Anchored: 1 isShadow: 0 mapq: 60 size: 150
+[2026-12-05T09:14:35.953764Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] +++++++++++ALT
+[2026-12-05T09:14:35.954421Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP1: isFrag: 0 fragProb: 0
+[2026-12-05T09:14:35.955275Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:14:35.955938Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: -309.271
+[2026-12-05T09:14:35.956681Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP2: isFrag: 0 fragProb: 0
+[2026-12-05T09:14:35.957439Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:14:35.958138Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: -309.271
+[2026-12-05T09:14:35.958893Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] +++++++++++REF
+[2026-12-05T09:14:35.959661Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP1: isFrag: 1 fragProb: 0
+[2026-12-05T09:14:35.960456Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:14:35.961217Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 1 isTier2SplitSupport: 1 splitEvidence: 0.657718 splitLnLhood: -0.110047
+[2026-12-05T09:14:35.961987Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] ----BP2: isFrag: 0 fragProb: 0
+[2026-12-05T09:14:35.962685Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read1ev: isEval: 0 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: 0
+[2026-12-05T09:14:35.963437Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] read2ev: isEval: 1 isSplitSupport: 0 isTier2SplitSupport: 0 splitEvidence: 0 splitLnLhood: -276.91
+[2026-12-05T09:14:35.964048Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] FRAGMENT_END
+[2026-12-05T09:14:35.964788Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:14:35.965553Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] [processEdge(int, GSCOptions const&, SVLocusSet const&, std::vector<EdgeThreadLocalData, std::allocator<EdgeThreadLocalData> >&, EdgeInfo)::current_edge_info*] = Exception caught in thread 0 while processing graph edge: edgeinfo locus:node1:node2: 0:0:1
+[2026-12-05T09:14:35.966252Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node1:LocusNode: GenomeInterval: 0:[99980,100020) n_edges: 1 out_count: 300 evidence: [99890,100710)
+[2026-12-05T09:14:35.966961Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	EdgeTo: 1 out_count: 300
+[2026-12-05T09:14:35.967593Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node1:EndUserGenomeInterval: chrFixture:99981-100020
+[2026-12-05T09:14:35.968311Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node2:LocusNode: GenomeInterval: 0:[100580,100620) n_edges: 1 out_count: 300 evidence: [100580,100620)
+[2026-12-05T09:14:35.969082Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	EdgeTo: 0 out_count: 300
+[2026-12-05T09:14:35.969793Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	node2:EndUserGenomeInterval: chrFixture:100581-100620
+[2026-12-05T09:14:35.970645Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:14:35.971474Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] [SVScorer::scoreSV(SVCandidateSetData const&, std::vector<SVCandidateAssemblyData, std::allocator<SVCandidateAssemblyData> > const&, SVMultiJunctionCandidate const&, std::vector<SVId, std::allocator<SVId> > const&, std::vector<bool, std::allocator<bool> > const&, bool, bool, std::vector<SVModelScoreInfo, std::allocator<SVModelScoreInfo> >&, SVModelScoreInfo&, bool&, SVEvidenceWriterData&)::scoring_candidate_info*] = Exception caught while attempting to score SVCandidate:
+[2026-12-05T09:14:35.972277Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	isImprecise?: 0
+[2026-12-05T09:14:35.972990Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	forwardTranscriptStrandReadCount: 0 ; reverseTranscriptStrandReadCount: 0
+[2026-12-05T09:14:35.973691Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	index candidate:assemblyAlign:assemblySegment: 0:0:0
+[2026-12-05T09:14:35.974497Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	Alignment: 600D
+[2026-12-05T09:14:35.975238Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	BreakendInsertSeq: 
+[2026-12-05T09:14:35.976051Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	Breakend: GenomeInterval: 0:[99999,100000) RIGHT_OPEN
+[2026-12-05T09:14:35.976876Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	SVBreakendLowResEvidence: pair: 0 local_pair: 0 cigar: 100 softclip: 0 semialign: 0 shadow: 0 split_align: 0 unknown: 0
+[2026-12-05T09:14:35.977618Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:14:35.978420Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	Breakend: GenomeInterval: 0:[100600,100601) LEFT_OPEN
+[2026-12-05T09:14:35.979203Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 	SVBreakendLowResEvidence: pair: 0 local_pair: 0 cigar: 100 softclip: 0 semialign: 0 shadow: 0 split_align: 0 unknown: 0
+[2026-12-05T09:14:35.980005Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:14:35.980791Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:14:35.981575Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] 
+[2026-12-05T09:14:35.982383Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] cmdline:	/usr/local/libexec/GenerateSVCandidates --threads 1 --align-stats /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/alignmentStats.xml --graph-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svLocusGraph.bin --bin-index 0 --bin-count 1 --max-edge-count 10 --min-candidate-sv-size 8 --min-candidate-spanning-count 3 --min-scored-sv-size 50 --ref /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/fixture/synthetic.fa --candidate-output-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svHyGen/candidateSV.0000.vcf --diploid-output-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svHyGen/diploidSV.0000.vcf --min-qual-score 10 --min-pass-qual-score 20 --min-pass-gt-score 15 --enable-remote-read-retrieval --edge-runtime-log /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/workspace/svHyGen/edgeRuntimeLog.0000.txt --edge-stats-log /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/results/stats/svCandidateGenerationStats.xml --edge-stats-report /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/manta/positive/results/stats/svCandidateGenerationStats.tsv --align-file /scratch/igorno-alignssl_manta_syn_delpc_20261205_run01/runs/1656716/fixture/positive.bam
+[2026-12-05T09:14:35.983225Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] version:	1.6.0
+[2026-12-05T09:14:35.984002Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] buildTime:	2025-02-04T13:14:50.220368Z
+[2026-12-05T09:14:35.984736Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [generateCandidateSV_0000] compiler:	g++-13.3.0
+[2026-12-05T09:14:35.987219Z] [hydra-n12.ipa.icgbio.ru] [471747_1] [pyflowTaskWrapper:generateCandidateSV_0000] Task: 'generateCandidateSV_0000' exit code: '1'

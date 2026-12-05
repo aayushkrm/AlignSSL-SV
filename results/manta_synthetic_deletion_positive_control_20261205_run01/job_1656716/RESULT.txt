@@ -1,0 +1,7 @@
+purpose=synthetic_engineering_positive_control_only
+scientific_claims=none
+job_id=1656716
+node=hydra-n12.ipa.icgbio.ru
+status=FAIL
+exit_status=1
+last_marker=STEP_FINISHED

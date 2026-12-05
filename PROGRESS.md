@@ -63,7 +63,9 @@ nor scored VCF contained the planted deletion. The cause is unresolved; the
 zero exit code does not mean the control passed. The [saved assessment](results/manta_synthetic_deletion_positive_control_20261205_run01/job_1656715/)
 retains this outcome. An [independent review](docs/research/2026-12-05-manta-positive-control-review.md)
 identified high-depth filtering as a plausible cause. Separate exome-mode
-diagnostic job `1656716` tests that hypothesis. Its workspace is
+diagnostic job `1656716` failed during candidate scoring: the graph had 100
+deletion-CIGAR observations but Manta reported zero spanning likelihood for
+all alleles. The fixture remains invalid. Its workspace is
 `/scratch/igorno-alignssl_manta_syn_delpc_20261205_run01`; inspect SLURM and
 retained logs before retrying.
 
