@@ -32,6 +32,13 @@ final denominator. A [literature update](docs/research/2026-12-05-short-read-lit
 identifies SCARD as an additional short-read comparator to assess if the
 initial headroom test warrants a wider comparison.
 
+### Synthetic matching bounds
+
+The [independent matching review](docs/research/2026-12-06-matching-primitive-review.md)
+found two cases where the lower bound could advance too readily. Both were
+fixed; 20 focused tests pass. The code has not scored real truth or caller
+records, and complete inputs and honest gate attestations remain required.
+
 ### BWA reproducibility check
 
 Cluster job `1657510` rebuilds BWA from the pinned source commit in a fresh
