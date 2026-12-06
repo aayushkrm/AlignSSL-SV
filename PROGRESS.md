@@ -45,6 +45,8 @@ An [independent resource review](docs/research/2026-12-06-alignment-resource-rev
 found no representative BWA timing for the 24-hour allocation. Measure a
 bounded representative workload and set the full-run time with margin; record
 effective Slurm resources and define BAM identity and quality gates.
+The [sample-identity investigation](docs/research/2026-12-06-sample-identity-options.md)
+proposes an independent trio fingerprint; it has not yet been run or validated.
 
 ## 2026-12-05 continuation
 
