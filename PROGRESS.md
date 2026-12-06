@@ -21,6 +21,9 @@ before any real-data headroom decision.
 An [independent verifier review](docs/research/2026-12-06-synthetic-verifier-review.md)
 found four adversarial cases missed by the first synthetic-control tests;
 the proposed verifier remains unaccepted while they are corrected.
+A [draft control-selection protocol](docs/research/2026-12-06-real-control-selection-protocol.md)
+proposes blinded selection and an explicit SV-reference witness. It is under
+independent review; no positive or reference controls have been selected.
 
 ### Fresh reference setup
 
