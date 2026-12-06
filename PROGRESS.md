@@ -15,6 +15,9 @@ An [independent scientific review](docs/research/2026-12-06-headroom-scientific-
 found that matching ambiguity, incomplete track joins, locus grouping and
 caller-region edges could make the early-stop upper bound too small. No
 end-to-end headroom result is yet valid. HG002 remains development data.
+An [input audit](docs/research/2026-12-06-headroom-input-audit.md) identifies
+unverified repeat-track completeness and other gates that must be resolved
+before any real-data headroom decision.
 
 ### Fresh reference setup
 
