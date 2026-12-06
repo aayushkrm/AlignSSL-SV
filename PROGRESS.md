@@ -16,6 +16,18 @@ found that matching ambiguity, incomplete track joins, locus grouping and
 caller-region edges could make the early-stop upper bound too small. No
 end-to-end headroom result is yet valid. HG002 remains development data.
 
+### Fresh reference setup
+
+Job `1659961` started the reviewed fresh setup in
+`/scratch/igorno-alignssl-del-pilot/setup_20261205_attempt03`. On 2026-12-06
+at 11:07 cluster time it was running; the scheduler-stored script SHA-256
+`453690364c0d31c3c3e2b0c362caa3dd7935dd4d29193aeb411b8842dec0015d`
+matches the reviewed script in commit `e0dda8c`. The staged workflow files
+were checked against that commit. The earlier attempt directories were
+preserved. This setup relies on the documented same-user filesystem trust
+assumption. Verify successful status, provenance and artifact checks before
+any alignment; no alignment has started.
+
 ## 2026-12-05 continuation
 
 The interrupted HGNC history check completed before the session ended. Its
@@ -76,8 +88,8 @@ Separate [verification job `1656719`](results/hg002_reference_verification_20261
 completed successfully: the publisher MD5, decompressed-to-unpacked FASTA
 SHA-256 and 179 recorded artifact hashes matched. This does not independently
 attest BWA binary build provenance or dynamic libraries. No alignment job has been submitted. The [independent workflow review](docs/research/2026-12-05-alignment-workflow-review.md)
-conditionally accepted the revised code snapshot after fixes. A fresh setup
-and scheduler-side checks remain required before alignment.
+conditionally accepted the revised code snapshot after fixes. The fresh
+setup and scheduler-side checks are tracked in the continuation above.
 Inspect the live job and setup status before retrying or launching dependent work.
 
 ### Population panel provenance — 2026-12-05
