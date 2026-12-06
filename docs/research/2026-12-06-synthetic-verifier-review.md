@@ -24,3 +24,13 @@ and scored files contain a planted deletion matching reconstructed reference,
 the scored record is PASS and `0/1`, and both control outputs contain no
 records. The verifier does not establish original FASTA bytes, alignments,
 control composition, caller execution, provenance or real-data sensitivity.
+
+## Second review
+
+The reviewer confirmed the four reproduced cases above fail after revision;
+86 tests passed on the reviewed files. Two further cases remain: missing or
+zero `positive_sample.deletion_pairs` can pass, and oversized numeric VCF or
+JSON values can escape as exceptions instead of structured failure. The
+verifier remains unaccepted while these cases are corrected and rechecked.
+Its result is content consistency, not authentication of the source job or
+saved artifact hashes.
