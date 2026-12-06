@@ -27,6 +27,10 @@ were checked against that commit. The earlier attempt directories were
 preserved. This setup relies on the documented same-user filesystem trust
 assumption. Verify successful status, provenance and artifact checks before
 any alignment; no alignment has started.
+An [independent resource review](docs/research/2026-12-06-alignment-resource-review.md)
+found no representative BWA timing for the 24-hour allocation. Measure a
+bounded representative workload and set the full-run time with margin; record
+effective Slurm resources and define BAM identity and quality gates.
 
 ## 2026-12-05 continuation
 
