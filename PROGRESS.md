@@ -18,6 +18,9 @@ end-to-end headroom result is yet valid. HG002 remains development data.
 An [input audit](docs/research/2026-12-06-headroom-input-audit.md) identifies
 unverified repeat-track completeness and other gates that must be resolved
 before any real-data headroom decision.
+An [independent verifier review](docs/research/2026-12-06-synthetic-verifier-review.md)
+found four adversarial cases missed by the first synthetic-control tests;
+the proposed verifier remains unaccepted while they are corrected.
 
 ### Fresh reference setup
 
