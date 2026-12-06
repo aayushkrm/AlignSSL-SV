@@ -20,7 +20,9 @@ unverified repeat-track completeness and other gates that must be resolved
 before any real-data headroom decision.
 An [independent verifier review](docs/research/2026-12-06-synthetic-verifier-review.md)
 found four adversarial cases missed by the first synthetic-control tests;
-the proposed verifier remains unaccepted while they are corrected.
+those and two later cases were corrected and independently rechecked. The
+verifier is accepted only as a synthetic content-consistency check, not as
+proof of execution provenance or real-data sensitivity.
 A [draft control-selection protocol](docs/research/2026-12-06-real-control-selection-protocol.md)
 proposes blinded selection and an explicit SV-reference witness. It is under
 independent review; no positive or reference controls have been selected.

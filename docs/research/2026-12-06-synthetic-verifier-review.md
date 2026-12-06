@@ -34,3 +34,14 @@ JSON values can escape as exceptions instead of structured failure. The
 verifier remains unaccepted while these cases are corrected and rechecked.
 Its result is content consistency, not authentication of the source job or
 saved artifact hashes.
+
+## Targeted re-review
+
+The reviewer accepted the final verifier for its limited synthetic purpose.
+It checked the final file hashes, reran 95 verifier tests, and independently
+confirmed that missing, zero or boolean positive deletion counts and
+5,000-digit POS, END, SVLEN or JSON seed values return structured failures.
+The retained outputs pass. This does not authenticate their originating job,
+prove input-read composition or caller execution, or establish biological
+performance. Metadata counts remain assertions. Backend routing is not
+independently attested.
