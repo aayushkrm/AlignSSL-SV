@@ -24,6 +24,9 @@ the proposed verifier remains unaccepted while they are corrected.
 A [draft control-selection protocol](docs/research/2026-12-06-real-control-selection-protocol.md)
 proposes blinded selection and an explicit SV-reference witness. It is under
 independent review; no positive or reference controls have been selected.
+The review found that excluding positive controls from primary headroom
+bounds could cause a false stop. The draft now retains them and remains on
+hold pending revisions to control evidence, matching and allocation.
 
 ### Fresh reference setup
 

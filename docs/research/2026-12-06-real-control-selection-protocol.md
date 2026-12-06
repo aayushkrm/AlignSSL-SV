@@ -1,6 +1,9 @@
 # HG002 Manta real-data control-selection protocol
 
-**Status (2026-12-06): protocol proposed; controls not selected.** The current
+**Status (2026-12-06): draft under revision; do not use for selection or a
+headroom decision.** An independent review found unresolved issues in the
+control design and allocation described below. Controls have not been
+selected. The current
 workspace contains no frozen 10-positive/10-reference manifest. This document
 defines how to select one before a real-data Manta run. It does not report a
 Manta result.
@@ -23,7 +26,40 @@ upstream evidence with a benchmark release.
 HG002 truth and parts of its target-gene frame were exposed before this
 protocol. This is development evidence, not a held-out test. Do not use the
 20 controls to tune Manta, tune a detector, or claim independent replication.
-Keep their loci out of any later discovery or headroom numerator.
+Retain eligible positive-control groups in the primary headroom bounds and
+report their contribution separately. Removing them could create a false
+stop. A control-excluded analysis has a different, restricted estimand and
+cannot support the original full-territory stop claim.
+
+## Independent review: revisions required
+
+A separate reviewer was requested as `gpt-6.1-terra` with high effort; backend
+routing is not independently attested. Before this draft governs selection:
+
+- Define and verify junction-read support and mappability for the original
+  high-confidence positives, and match or stratify reference controls by
+  repeat or segmental-duplication context. Do not generalize a deliberately
+  easy control set's pass rate to all eligible deletions.
+- Specify diploid reference evidence for every 50–2,000 bp deletion whose
+  deleted span overlaps the core, including out-of-core breakpoints. Pinned
+  haplotype alignments need uniquely anchored flanks, competing-placement
+  checks and sufficient sequence context; disputed cases remain unresolved.
+  An absent VCF row or a generic assembly label is insufficient.
+- Treat the size quotas and location caps below as provisional diversity
+  preferences, not established necessities. Specify a joint deterministic
+  allocation, tie-break and reviewed fallback before opening caller results.
+  A shortfall makes validation incomplete; it says nothing about biological
+  headroom.
+- The strict interior and mask rules below are control-selection restrictions
+  only. Primary eligibility follows the original design's qualifying
+  placement and territory-union anchor rules. Preserve plausible ambiguous,
+  one-source and boundary cases in the conservative upper bound.
+- Freeze a reviewed control pass rule before opening outputs. Report candidate,
+  scored and PASS non-reference stages separately, preserve sample filters,
+  reconcile scored-only records, and retain exact versus possible matches.
+
+Until these issues are resolved and reviewed, the following detailed rules
+are proposals, not an approved executable protocol.
 
 ```mermaid
 flowchart LR
