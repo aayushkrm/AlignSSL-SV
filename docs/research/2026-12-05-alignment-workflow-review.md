@@ -71,3 +71,17 @@ post-claim completion check and pre-created SLURM log directories were
 addressed in the revised packet. Synthetic pair-check tests passed; the
 reviewer did not run the cluster workflow. These findings are being corrected
 and require re-review before alignment.
+
+## Final packet review — 6 December
+
+The independent reviewer rechecked the final setup, runner and validator
+hashes and found no remaining blocking defect in that code snapshot. It
+verified the atomic artifact manifest, required coverage, final setup status
+and matching job ID, and the snapshot-receipt comparison. Fifteen focused
+synthetic tests and shell syntax checks passed. The review did not execute a
+full setup or alignment on SLURM or verify the actual attempt02 artifacts.
+The workflow relies on a documented trust assumption that another process with
+the same user ID does not alter and restore files between hash checks;
+read-only permissions alone are not immutability. Scheduler-stored script
+verification must succeed on the cluster. Acceptance is limited to the
+reviewed bytes and these stated conditions.

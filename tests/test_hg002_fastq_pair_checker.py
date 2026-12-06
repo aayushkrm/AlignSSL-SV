@@ -5,13 +5,14 @@ from pathlib import Path
 
 import pytest
 
-SOURCE = Path(__file__).resolve().parents[1] / "cluster/check_hg002_fastq_pairs_20261205.c"
+ROOT = Path(__file__).resolve().parents[1]
 
 
-@pytest.fixture(scope="module")
-def checker(tmp_path_factory):
+@pytest.fixture(scope="module", params=["check_hg002_fastq_pairs_20261205.c", "check_hg002_fastq_pairs_20261205_attempt02.c"])
+def checker(tmp_path_factory, request):
     binary = tmp_path_factory.mktemp("fastq-checker") / "checker"
-    subprocess.run(["cc", "-std=c11", "-O2", "-Wall", "-Wextra", "-Werror", str(SOURCE), "-lz", "-o", str(binary)], check=True)
+    source = ROOT / "cluster" / request.param
+    subprocess.run(["cc", "-std=c11", "-O2", "-Wall", "-Wextra", "-Werror", str(source), "-lz", "-o", str(binary)], check=True)
     return binary
 
 
@@ -51,3 +52,11 @@ def test_truncated_gzip_is_rejected(checker, tmp_path):
             stream.write(record("a", mate))
     paths[1].write_bytes(paths[1].read_bytes()[:-6])
     assert subprocess.run([str(checker), *map(str, paths)], capture_output=True).returncode != 0
+
+
+def test_name_mismatch_at_end_of_stream_is_rejected(checker, tmp_path):
+    r1 = record("a", 1) + record("b", 1) + record("c", 1)
+    r2 = record("a", 2) + record("b", 2) + record("wrong", 2)
+    result = run_pair(checker, tmp_path, r1, r2)
+    assert result.returncode != 0
+    assert "pair=3" in result.stderr

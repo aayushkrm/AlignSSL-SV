@@ -75,8 +75,9 @@ runtime verification remain open. SLURM completion alone does not establish thes
 Separate [verification job `1656719`](results/hg002_reference_verification_20261205_run01/)
 completed successfully: the publisher MD5, decompressed-to-unpacked FASTA
 SHA-256 and 179 recorded artifact hashes matched. This does not independently
-attest BWA binary build provenance or dynamic libraries. No alignment job has been submitted. An [independent workflow review](docs/research/2026-12-05-alignment-workflow-review.md)
-found execution and provenance blockers; fixes and re-review are required.
+attest BWA binary build provenance or dynamic libraries. No alignment job has been submitted. The [independent workflow review](docs/research/2026-12-05-alignment-workflow-review.md)
+conditionally accepted the revised code snapshot after fixes. A fresh setup
+and scheduler-side checks remain required before alignment.
 Inspect the live job and setup status before retrying or launching dependent work.
 
 ### Population panel provenance — 2026-12-05

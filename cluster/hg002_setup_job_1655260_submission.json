@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "job_id": "1655260",
+  "job_name": "hg002_ref_tools",
+  "submitted_at_utc": "2026-12-04T18:49:37Z",
+  "script_path": "/scratch/igorno-alignssl-del-pilot/setup_20261205/workflow/prepare_hg002_reference_toolchain_20261205.sbatch",
+  "script_sha256_at_submission": "968097b2310bfa33253cd514c3cb3c6bbea0d5a28757d70ebc6286292855b8e0",
+  "local_source_path": "/Users/akm/aayushkrm-AlignSSL/repo/cluster/prepare_hg002_reference_toolchain_20261205.sbatch",
+  "alignment_submitted": false,
+  "note": "The submitted setup script is preserved unchanged. This receipt binds job 1655260 to its exact script bytes."
+}
