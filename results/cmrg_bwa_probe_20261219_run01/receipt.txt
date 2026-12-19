@@ -1,0 +1,7 @@
+queries: OK
+2d6b83b4b8851bc09d4aabdfc0429b0ffc8383261252aaed5e00682a04ad0a42  /home/igorno/miniconda3/envs/celllines/bin/bwa
+953c1f9dfd12f2ceb09d08226c3270b1d6f7f2bb7c8ab42b00d05a4db98762b5  cmrg_bwa_probe.sh
+[main] Version: 0.7.19-r1273
+[main] CMD: /home/igorno/miniconda3/envs/celllines/bin/bwa mem -t 4 ../setup_20261205_attempt03/reference/bwa_index/GCA_000001405.15_GRCh38_no_alt_analysis_set probes.fa
+[main] Real time: 3.215 sec; CPU: 6.154 sec
+3b79f14e12b6259064c840b9bb6181282e6282ddbbda7c2425553c81cc369c04  mapping.1726032
