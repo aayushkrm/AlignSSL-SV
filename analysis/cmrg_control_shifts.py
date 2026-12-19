@@ -6,7 +6,6 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
-import sys
 
 PAD = 4096
 
@@ -54,14 +53,30 @@ def track_hits(path, cuts):
     return hits
 
 
-def report(cache, tracks, territory):
+def placement_flags(x, size, masks, genes, covered):
+    end = x + size
+    masked = all(any(a <= x-200 and end+200 <= b for a,b in spans) for spans in masks)
+    interior = any(a <= x-2000 and end+2000 <= b for a,b in genes)
+    return masked, interior, x in covered or end in covered
+
+
+def report(cache, tracks, territory, full=False):
     from cmrg_control_concordance import compare
     from cmrg_control_pairs import SAMTOOLS, FASTA
     from cmrg_control_capacity import BINS, capacity
     rows = []
-    receipt = compare(cache, tracks, territory, concordant=rows)
     repo = Path(__file__).resolve().parents[1]
-    prior = repo / 'results/cmrg_control_concordance_20261219_run01/counts.json'
+    if full:
+        from cmrg_control_preflight import scan
+        literal = []
+        receipt = scan(cache, tracks, territory, literal_rows=literal)
+        prior = repo / 'results/cmrg_control_preflight_20261219_run01/counts.json'
+        for c,p,ref,alt,_,_ in literal:
+            size = len(ref)-len(alt)
+            rows.append((c,int(p),ref,alt,BINS[int(size >= 100)+int(size >= 500)]))
+    else:
+        receipt = compare(cache, tracks, territory, concordant=rows)
+        prior = repo / 'results/cmrg_control_concordance_20261219_run01/counts.json'
     if receipt != json.loads(prior.read_text()):
         raise ValueError('concordance changed')
     rows.sort(key=lambda r: len(r[3])-len(r[2]))
@@ -95,6 +110,8 @@ def report(cache, tracks, territory):
         records.append(dict(chrom=c, pos1=p, size=n, group=group, min_start0=lo,
                             max_start0=hi, masks=masked, territory=span,
                             window_sha256=hashlib.sha256(seq.encode()).hexdigest()))
+        if full:
+            records[-1]['encoded_start0'] = p-1+prefix
     cuts = {c:sorted(xs) for c,xs in cuts.items()}
     hits = [track_hits(tracks/name,cuts) for name in
             ('GRCh38_AllTandemRepeats.bed.gz','GRCh38_segdups.bed.gz')]
@@ -105,10 +122,33 @@ def report(cache, tracks, territory):
         covered = hits[0][c] | hits[1][c]
         r['placements'] = len(starts)
         r['track_supported'] = sum(x in covered or x+r['size'] in covered for x in starts)
+        if full:
+            flags = [placement_flags(x, r['size'], [m[c] for m in masks], genes[c], covered)
+                     for x in starts]
+            encoded = flags[starts.index(r['encoded_start0'])]
+            r.update(encoded_masks=encoded[0], encoded_interior=encoded[1],
+                     encoded_track=encoded[2], encoded_pass=all(encoded),
+                     joint_pass=sum(map(all, flags)))
+            continue
         if r['masks'] and r['territory'] and r['track_supported'] == len(starts):
             pool[c].setdefault(r['territory'],set()).add(BINS.index(r['group']))
+    if full:
+        for group, expected in receipt['encoded_placement_counts'].items():
+            subset = [r for r in records if r['group'] == group]
+            actual = dict(literal_gt=len(subset),
+                          both_masks=sum(r['encoded_masks'] for r in subset),
+                          interior=sum(r['encoded_masks'] and r['encoded_interior'] for r in subset),
+                          either_cut_track=sum(r['encoded_pass'] for r in subset))
+            if actual != expected:
+                raise ValueError((group, actual, expected))
+        return dict(records=records)
     return dict(all_placement_assignments=capacity(pool), records=records)
 
 
 if __name__ == '__main__':
-    print(json.dumps(report(*map(Path,sys.argv[1:])), indent=2))
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument('inputs', type=Path, nargs=3)
+    parser.add_argument('--full', action='store_true', help='Audit all literal preflight rows')
+    args = parser.parse_args()
+    print(json.dumps(report(*args.inputs, full=args.full), indent=2))

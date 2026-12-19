@@ -7,7 +7,7 @@ import json
 import sys
 
 
-def scan(cache, tracks, territory, *, selected_rows=None):
+def scan(cache, tracks, territory, *, selected_rows=None, literal_rows=None):
     hashes = {}
 
     def lines(path):
@@ -65,6 +65,9 @@ def scan(cache, tracks, territory, *, selected_rows=None):
         interior = any(a <= start - 2000 and end + 2000 <= b for a, b in genes[chrom])
         rows.append((chrom, start, end, length, masked, interior))
         records.append((chrom, pos, ref, alt, gt, filt))
+
+    if literal_rows is not None:
+        literal_rows.extend(records)
 
     hits = set()
     for name in ("GRCh38_AllTandemRepeats.bed.gz", "GRCh38_segdups.bed.gz"):
