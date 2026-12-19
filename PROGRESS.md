@@ -27,7 +27,9 @@ rows as possible. These counts precede grouping and caller matching.
 The [local junction check](results/cmrg_local_junctions_20261219_run01/README.md)
 found no locally distinct exact 151-base read for 11 of 66 possible rows.
 All five concordant large candidates cleared this necessary check.
-Genome-wide competition and observed support remain open.
+The [GRCh38 exact scan](results/cmrg_exact_scan_20261219_run01/README.md)
+found no additional matches among 8,495 locally absent starts.
+Near matches, unique flank mapping and observed support remain open.
 The [dosage comparison](results/cmrg_control_concordance_20261219_run01/README.md)
 found 60 of 65 rows with identical alleles and matching dosage, one
 dosage conflict on chr16 and four without identical representation.

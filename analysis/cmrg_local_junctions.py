@@ -30,7 +30,7 @@ def diagnostic(seq, lo, hi, size, length=151):
                 best_min_flank=max((min(-x, x+length-(hi-lo)) for x in absent), default=0))
 
 
-def report(cache):
+def report(cache, queries=None):
     from cmrg_control_pairs import FASTA, SAMTOOLS
     from cmrg_control_shifts import bounds, PAD
     repo = Path(__file__).resolve().parents[1]
@@ -63,6 +63,11 @@ def report(cache):
         lo,hi = bounds(seq, r['encoded_start0']-offset, r['size'])
         if (lo+offset, hi+offset) != (r['min_start0'],r['max_start0']):
             raise ValueError('shift mismatch')
+        if queries is not None:
+            alt = seq[:lo]+seq[lo+r['size']:]
+            for start in range(hi-150, lo):
+                read = alt[start:start+151]
+                queries.write(f'{len(out)} {start-lo} {read}\n')
         out.append(dict(chrom=r['chrom'], pos1=r['pos1'], size=r['size'],
                         possible=r['joint_pass']>0, stable=r['joint_pass']==r['placements'],
                         **diagnostic(seq,lo,hi,r['size'])))
