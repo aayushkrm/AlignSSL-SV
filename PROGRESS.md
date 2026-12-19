@@ -29,7 +29,10 @@ found no locally distinct exact 151-base read for 11 of 66 possible rows.
 All five concordant large candidates cleared this necessary check.
 The [GRCh38 exact scan](results/cmrg_exact_scan_20261219_run01/README.md)
 found no additional matches among 8,495 locally absent starts.
-Near matches, unique flank mapping and observed support remain open.
+The [substitution scan](results/cmrg_hamming_20261219_run01/README.md)
+found 47 of 66 possible rows with any start at least three substitutions
+from GRCh38. The 714 bp deletion had only eight such starts. Unique
+flank mapping and observed support remain open.
 The [dosage comparison](results/cmrg_control_concordance_20261219_run01/README.md)
 found 60 of 65 rows with identical alleles and matching dosage, one
 dosage conflict on chr16 and four without identical representation.
