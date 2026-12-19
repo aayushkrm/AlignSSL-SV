@@ -36,7 +36,10 @@ flank mapping and observed support remain open.
 The [single-end BWA probe](results/cmrg_bwa_probe_20261219_run01/README.md)
 found two-sided mappings for only two of six possible large deletions.
 Requiring those mappings would make the three-large-control quota
-infeasible. Keep selection on hold for review of paired and clipped evidence.
+infeasible. The [paired probe](results/cmrg_pair_probe_20261219_run01/README.md)
+found high-MAPQ flank pairs for four of six large rows at both 370
+and 649 bp. This does not establish junction support. Keep selection
+on hold pending actual fragment evidence and independent review.
 The [dosage comparison](results/cmrg_control_concordance_20261219_run01/README.md)
 found 60 of 65 rows with identical alleles and matching dosage, one
 dosage conflict on chr16 and four without identical representation.

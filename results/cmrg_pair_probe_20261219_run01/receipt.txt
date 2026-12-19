@@ -1,0 +1,14 @@
+9b5f8ce5b307e8c41121cf054786e12a0f1e2a1eed9154addfbbd36248b39c67  ../timing_20261206.1726024/timing.first1000000.markdup.bam
+147c2a2fdbd2a45478665d91cd756a520202c6fc282971bf6fc9793a516842f6  lengths.txt
+851077 [220, 370, 649]
+406.7107,172.3514
+2d6b83b4b8851bc09d4aabdfc0429b0ffc8383261252aaed5e00682a04ad0a42  /home/igorno/miniconda3/envs/celllines/bin/bwa
+1d79a4fc9b6f450b6b74bc0f5202d1b34febe8cfe11c6bce883e77ca2b405ffc  placements.json
+9723e3f050ec9030306f2b778866bbe32401174800c23ea87292fa515092fa10  cmrg_pair_probe.py
+ff3b0502fa5cd643b9483ddcaad39a5d814ef0126baa77db86b1f9b6721f5701  cmrg_pair_probe.sh
+3cf35f0b1275126944c439608940acdfc8b3577c126a13c9aa6efa3c97e0dcca  R1.fa
+1dbdb3d741ec5ba2740bf0abbb4819ae0342571343955150b4cf5939f7ec3d01  R2.fa
+[main] Version: 0.7.19-r1273
+[main] CMD: /home/igorno/miniconda3/envs/celllines/bin/bwa mem -t 4 -I 406.7107,172.3514 ../setup_20261205_attempt03/reference/bwa_index/GCA_000001405.15_GRCh38_no_alt_analysis_set R1.fa R2.fa
+[main] Real time: 2.567 sec; CPU: 3.964 sec
+314f740c080bf18f7141e9e70fd150c6ee289fe39cbc7da67f825f3cf6843cdd  pairs.1726034
