@@ -1,0 +1,30 @@
+{
+  "encoded_placement_counts": {
+    "100-499": {
+      "both_masks": 41,
+      "either_cut_track": 27,
+      "interior": 40,
+      "literal_gt": 44
+    },
+    "50-99": {
+      "both_masks": 34,
+      "either_cut_track": 32,
+      "interior": 34,
+      "literal_gt": 35
+    },
+    "500-2000": {
+      "both_masks": 8,
+      "either_cut_track": 6,
+      "interior": 8,
+      "literal_gt": 8
+    }
+  },
+  "sha256": {
+    "GRCh38_AllTandemRepeats.bed.gz": "ff58710eb3aab81c172f83ac263ab698068b0a4f0d8357d7347ff9a7b8774179",
+    "GRCh38_segdups.bed.gz": "09ac029a7d0d681a9f0ed6581a6bc10fc708a834bc3f91c46a9bef504f6055c5",
+    "HG002_GRCh38_CMRG_SV_v1.00.bed": "3306319595ffa472d8ba9a8ca8932304b01ec663e102900a61604410737ddf81",
+    "HG002_GRCh38_CMRG_SV_v1.00.vcf.gz": "06a8740ad93dd0ede325fcf04c85f687a835699da715c72bdcfade5d588fd19e",
+    "HG002_GRCh38_v5.0q_stvar.benchmark.bed": "2f75ce942e1dd9e1a443e4e04fac640104aae5e23fba24d7d3f2c1f1f9985b00",
+    "territory.bed": "96e3d603e3eb73d8fcb69f8738d0fdfde233e522cd9085316edf1d42c51a12dc"
+  }
+}
