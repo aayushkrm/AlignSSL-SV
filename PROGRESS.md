@@ -11,6 +11,13 @@ historical SSL study and its negative result. Maps to the Phase 0–5 plan in
 
 ## 2026-12-19 restart
 
+The [GIAB track audit](results/giab_v36_GRCh38_repeat_segdup_audit_20261206_run01/README.md)
+reproduced both reports byte for byte. All 1,403,470 tandem-repeat rows
+and 7,432 segmental-duplication rows fit the reference index. Both tracks
+have records on the 24 release chromosomes. The other 171 index contigs
+remain outside scope. Three HTTP headers for source README files were
+missing. Both compressed BED files match the publisher manifest.
+
 Slurm reports that setup job `1659961` completed in 00:50:38 with exit
 `0:0`. The attempt03 status and scheduler script digest agree with the
 submission below. On December 19, job `1726022` verified the completion
