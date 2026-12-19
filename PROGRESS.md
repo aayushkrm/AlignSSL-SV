@@ -50,6 +50,9 @@ job `1726024` with 8 CPUs and 64 GiB after independent review. The account
 used 457.78 GiB of 2 TiB before submission. Slurm stored the reviewed script.
 The first million pairs may overrepresent specific tiles. Their timing cannot
 establish full-run throughput or biological performance.
+The [pilot receipt](results/hg002_timing_20261219_run01/README.md) records
+completion in 393 seconds and a successful checksum replay. Simple scaling
+of four processing stages gives 26 hours before production overhead.
 
 ## 2026-12-06 continuation
 

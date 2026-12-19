@@ -1,0 +1,52 @@
+JobID|State|Elapsed|ExitCode|AllocCPUS|ReqMem|MaxRSS|TotalCPU
+1726024|COMPLETED|00:06:33|0:0|8|64G||22:43.137
+1726024.batch|COMPLETED|00:06:33|0:0|8||7002704K|22:43.137
+stage	elapsed_seconds
+verify_and_sample	116
+bwa_sort	212
+fixmate_sort	35
+markdup	13
+index_qc	3
+exit_code	0
+2012412 + 0 in total (QC-passed reads + QC-failed reads)
+2000000 + 0 primary
+0 + 0 secondary
+12412 + 0 supplementary
+132526 + 0 duplicates
+132526 + 0 primary duplicates
+2006844 + 0 mapped (99.72% : N/A)
+1994432 + 0 primary mapped (99.72% : N/A)
+2000000 + 0 paired in sequencing
+1000000 + 0 read1
+1000000 + 0 read2
+1957168 + 0 properly paired (97.86% : N/A)
+1991216 + 0 with itself and mate mapped
+3216 + 0 singletons (0.16% : N/A)
+23952 + 0 with mate mapped to a different chr
+12997 + 0 with mate mapped to a different chr (mapQ>=5)
+/scratch/igorno-alignssl-del-pilot/timing_20261206.1726024/timing.first1000000.markdup.bam: OK
+/scratch/igorno-alignssl-del-pilot/timing_20261206.1726024/timing.first1000000.markdup.bam.bai: OK
+sample.json: OK
+sample.sha256: OK
+receipts/HG002.novaseq.pcr-free.30x.R1.fastq.gz.receipt.json: OK
+receipts/HG002.novaseq.pcr-free.30x.R2.fastq.gz.receipt.json: OK
+timing.tsv: OK
+markdup_metrics.txt: OK
+flagstat.txt: OK
+idxstats.txt: OK
+header.sam.txt: OK
+toolchain_runtime_check.json: OK
+reviewed.sha256: OK
+9b5f8ce5b307e8c41121cf054786e12a0f1e2a1eed9154addfbbd36248b39c67  /scratch/igorno-alignssl-del-pilot/timing_20261206.1726024/timing.first1000000.markdup.bam
+c647f8ae06513184adecfee761887ed604bd4eaa9d01dd918933036e7f36ff16  /scratch/igorno-alignssl-del-pilot/timing_20261206.1726024/timing.first1000000.markdup.bam.bai
+b5a8dd402ea4a9e568f8369141802ba2478a9ca6c4b2951dc4cc11ef7a1b5545  sample.json
+cd5205e9461b7a1638f30d66864013b2e90b04676f56682e07f01e76e81879eb  sample.sha256
+6e13a61cd4365ce95c4cf7dbe173cb2341b73a574aba0608e21c3bed4a993902  receipts/HG002.novaseq.pcr-free.30x.R1.fastq.gz.receipt.json
+5c3b004013ede25293e6d78954497957a8e1bb71cc7e1f83994a6568e827265d  receipts/HG002.novaseq.pcr-free.30x.R2.fastq.gz.receipt.json
+6a6bd8dd319b43dc1f010a2d5222050567fdf840d344b4d94047ee7ddeba734b  timing.tsv
+025f55e6df73a548ceffeaad45f03b4257d3051b26654a0873b66bdcd911978a  markdup_metrics.txt
+9cd62645f0e549aac198462fe2756576a85a0e278b6f69bfc48253ae5a727909  flagstat.txt
+3331a15398913893e6f6fb77b165dc13fce6ed8296c746b3d687d95341b43a4c  idxstats.txt
+f5a9e90be8557762be248c0be1cd72fe373a4bf21d9dabc25faec05380a8c418  header.sam.txt
+a5db35d6be8927a2b0bffc83c4112cdc9d93cf42360431037e8ef417233f6611  toolchain_runtime_check.json
+418645455da92ea1798927836e23a7eae0b2b31777f9b899a36c7daba3d02546  reviewed.sha256
