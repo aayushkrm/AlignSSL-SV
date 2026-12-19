@@ -13,7 +13,10 @@ historical SSL study and its negative result. Maps to the Phase 0–5 plan in
 
 The [control feasibility screen](results/cmrg_control_preflight_20261219_run01/README.md)
 found 32, 27 and 6 rows at encoded placements in ascending size bins.
-The largest bin needs early review. No controls were selected.
+The [allocation check](results/cmrg_control_capacity_20261219_run01/README.md)
+found 44 intervals across 60 same-dosage rows. The draft quotas fit after
+any single interval loss. Only five intervals can supply three large
+controls before further checks. No controls were selected.
 The [dosage comparison](results/cmrg_control_concordance_20261219_run01/README.md)
 found 60 of 65 rows with identical alleles and matching dosage, one
 dosage conflict on chr16 and four without identical representation.

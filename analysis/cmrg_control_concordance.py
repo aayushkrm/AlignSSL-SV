@@ -9,7 +9,7 @@ import sys
 from cmrg_control_preflight import scan
 
 
-def compare(cache, tracks, territory):
+def compare(cache, tracks, territory, concordant=None):
     rows = []
     receipt = scan(cache, tracks, territory, selected_rows=rows)
     prior = Path(__file__).resolve().parents[1] / "results/cmrg_control_preflight_20261219_run01/counts.json"
@@ -55,6 +55,8 @@ def compare(cache, tracks, territory):
                 status = "same_dosage" if sorted(gt) == sorted(other_gt) else "different_dosage"
             status += f" CMRG={filt} v5.0q={other_filter}"
         counts[group][status] += 1
+        if concordant is not None and status.startswith("same_dosage "):
+            concordant.append((chrom, int(pos), ref, alt, group))
     return dict(v5_sha256=digest, rows=len(rows), counts=counts)
 
 

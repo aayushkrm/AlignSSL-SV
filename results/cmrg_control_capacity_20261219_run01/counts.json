@@ -1,0 +1,20 @@
+{
+  "rows": 60,
+  "intervals": 44,
+  "bins": {
+    "50-99": {
+      "intervals": 24,
+      "chromosomes": 13
+    },
+    "100-499": {
+      "intervals": 19,
+      "chromosomes": 12
+    },
+    "500-2000": {
+      "intervals": 5,
+      "chromosomes": 4
+    }
+  },
+  "assignments": 32539583,
+  "minimum_after_one_interval_loss": 9340699
+}
