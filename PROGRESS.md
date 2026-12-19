@@ -1,6 +1,6 @@
 # AlignSSL-SV — Progress Tracker & Checkpoint
 
-_Last updated: **2026-12-06** (earlier milestones retain their recorded dates). The research-restart section immediately below
+_Last updated: **2026-12-19** (earlier milestones retain their recorded dates). The research-restart section immediately below
 is authoritative for the new direction; Part I and Part II retain the
 historical SSL study and its negative result. Maps to the Phase 0–5 plan in
 `docs/project.md`, whose §16 carries the historical audit outcome._
@@ -8,6 +8,22 @@ historical SSL study and its negative result. Maps to the Phase 0–5 plan in
 **Legend:** ✅ done & verified · 🟡 in progress · ⬜ not started · ⚠️ decision/caveat for you
 
 ---
+
+## 2026-12-19 restart
+
+Slurm reports that setup job `1659961` completed in 00:50:38 with exit
+`0:0`. The attempt03 status and scheduler script digest agree with the
+submission below. On December 19, job `1726022` verified the completion
+record and all 188 setup artifacts. Its runtime check failed because I
+omitted activation of the celllines environment. Job `1726023` used the
+[corrected check](cluster/recheck_hg002_runtime_20261219.sh) and passed
+in two seconds. No full alignment or caller result follows from these checks.
+
+The pilot workspace expires January 4. The separate 64 GiB PairSV workspace
+expires December 22 with no extensions left. Ownership remains unresolved.
+The adapter review found conflicting insertion metadata could yield an
+exact match and breakpoint uncertainty could be lost in two paths. Keep
+real scoring on hold pending corrections and review.
 
 ## 2026-12-06 continuation
 
