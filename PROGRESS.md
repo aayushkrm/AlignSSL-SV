@@ -54,6 +54,9 @@ The [pilot receipt](results/hg002_timing_20261219_run01/README.md) records
 completion in 393 seconds and a successful checksum replay. Simple scaling
 of four processing stages gives 26 hours before production overhead.
 
+[Full alignment](docs/research/2026-12-19-hg002-alignment.md) started as job
+`1726028` with 8 CPUs, 64 GiB and a 72-hour limit. Output checks remain pending.
+
 ## 2026-12-06 continuation
 
 An [independent scientific review](docs/research/2026-12-06-headroom-scientific-review.md)
