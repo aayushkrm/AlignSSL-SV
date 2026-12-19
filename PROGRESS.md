@@ -17,6 +17,10 @@ The [allocation check](results/cmrg_control_capacity_20261219_run01/README.md)
 found 44 intervals across 60 same-dosage rows. The draft quotas fit after
 any single interval loss. Only five intervals can supply three large
 controls before further checks. No controls were selected.
+The [shift audit](results/cmrg_control_shifts_20261219_run01/README.md)
+verified 60 REF fields and 4,293 placements. All five large rows retained
+track support. The chr21 171 bp deletion changed context at 27 placements.
+Check the full pool before filtering on encoded cuts.
 The [dosage comparison](results/cmrg_control_concordance_20261219_run01/README.md)
 found 60 of 65 rows with identical alleles and matching dosage, one
 dosage conflict on chr16 and four without identical representation.
