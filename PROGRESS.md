@@ -30,7 +30,16 @@ The pilot workspace expires January 4. The separate 64 GiB PairSV workspace
 expires December 22 with no extensions left. Ownership remains unresolved.
 The adapter review found conflicting insertion metadata could yield an
 exact match and breakpoint uncertainty could be lost in two paths. Keep
-real scoring on hold pending corrections and review.
+real scoring on hold pending end-to-end evaluation. An independent reviewer
+retested the three failures after correction. The adapter now preserves
+the possible matches and rejects the conflicting exact match. Acceptance
+covers synthetic cases only.
+
+The [timing pilot](cluster/README_hg002_timing_20261206.md) started as
+job `1726024` with 8 CPUs and 64 GiB after independent review. The account
+used 457.78 GiB of 2 TiB before submission. Slurm stored the reviewed script.
+The first million pairs may overrepresent specific tiles. Their timing cannot
+establish full-run throughput or biological performance.
 
 ## 2026-12-06 continuation
 
