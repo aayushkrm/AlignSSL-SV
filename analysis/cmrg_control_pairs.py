@@ -12,10 +12,10 @@ FASTA = '/scratch/igorno-alignssl-del-pilot/setup_20261205_attempt03/reference/G
 SAMTOOLS = '/home/igorno/miniconda3/envs/celllines/bin/samtools'
 
 
-def load(path, column, sha):
+def load(path, column, sha, targets=PAIRS):
     if hashlib.sha256(path.read_bytes()).hexdigest() != sha:
         raise ValueError(path)
-    wanted = {(row[0], str(row[column])) for row in PAIRS}
+    wanted = {(row[0], str(row[column])) for row in targets}
     calls = {}
     with gzip.open(path, 'rt') as stream:
         for line in stream:
@@ -27,7 +27,7 @@ def load(path, column, sha):
                 if key in calls or set(ref + alt) - set('ACGT'):
                     raise ValueError(key)
                 calls[key] = ref, alt, data.split(':')[fmt.split(':').index('GT')], filt
-    return [calls[row[0], str(row[column])] for row in PAIRS]
+    return [calls[row[0], str(row[column])] for row in targets]
 
 
 def compare(cache):

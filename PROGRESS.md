@@ -22,6 +22,9 @@ matched GRCh38. All four single-record alternate sequences differed across
 releases. The [multi-record comparison](results/cmrg_control_haplotypes_20261219_run01/README.md)
 found no identical deletion columns in either window. Reference fill
 limits interpretation. Keep these cases unresolved for control selection.
+The [chr16 reconstruction](results/cmrg_control_chr16_20261219_run01/README.md)
+confirms one shared core deletion sequence. Dosage remains disputed.
+The padded sequence differs on both columns. Keep these endpoints separate.
 
 The [GIAB track audit](results/giab_v36_GRCh38_repeat_segdup_audit_20261206_run01/README.md)
 reproduced both reports byte for byte. All 1,403,470 tandem-repeat rows

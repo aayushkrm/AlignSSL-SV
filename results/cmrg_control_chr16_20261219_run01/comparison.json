@@ -1,0 +1,87 @@
+[
+  {
+    "region": "chr16:30748840-30749291",
+    "positions": [
+      30749040,
+      30749040
+    ],
+    "gt": [
+      "1|1",
+      "0|1"
+    ],
+    "reference_sha256": "0f6ada829eefb9ca546598bcc5aa36f9033133ecf1e5c2e3d05e1dc9a0d63947",
+    "core": {
+      "positions": [
+        [
+          30749040
+        ],
+        [
+          30749040,
+          30749088,
+          30749088
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          51,
+          51
+        ],
+        [
+          0,
+          51
+        ]
+      ]
+    },
+    "padded": {
+      "positions": [
+        [
+          30749040
+        ],
+        [
+          30748999,
+          30749040,
+          30749088,
+          30749088,
+          30749106,
+          30749130,
+          30749204,
+          30749280
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          51,
+          51
+        ],
+        [
+          15,
+          42
+        ]
+      ]
+    }
+  }
+]

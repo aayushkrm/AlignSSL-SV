@@ -61,3 +61,17 @@ def test_end_overlap(tmp_path):
     assert rows[0].end == 10
     assert rows[0].ps == '8'
     assert 'boundary' in evaluate('ACG', 10, [rows, []])['uncertainty']
+
+
+def test_shared_deletion_different_dosage():
+    groups = [[Record(10, 'ACG', 'A', gt)] for gt in ('1|1', '0|1')]
+    result = evaluate('ACGT', 10, groups)
+    assert result['net_deletion_bp'] == [[2, 2], [0, 2]]
+    assert result['equal_columns'] == [[False, True], [False, True]]
+    assert result['same_diploid'] is False
+
+
+def test_repeated_chromosome_does_not_silently_overwrite_window(tmp_path):
+    from analysis.cmrg_control_haplotypes import compare
+    with pytest.raises(ValueError, match='one window per chromosome'):
+        compare(tmp_path, [('chr16', 201, 201), ('chr16', 900, 900)])

@@ -3,12 +3,12 @@
 Coordinates are one-based and inclusive. Uncalled sequence uses the reference.
 Equality describes only the selected records, not benchmark completeness.
 """
+import argparse
 import gzip
 import hashlib
 import json
 from pathlib import Path
 import subprocess
-import sys
 from typing import NamedTuple
 
 if __package__:
@@ -132,12 +132,14 @@ def evaluate(seq, start, groups):
     return result
 
 
-def compare(cache):
+def compare(cache, targets=pairs.PAIRS):
+    if len({c for c, _, _ in targets}) != len(targets):
+        raise ValueError("expected one window per chromosome")
     paths = [Path(cache) / name for name, _ in SOURCES]
-    focal = [pairs.load(path, column, digest)
+    focal = [pairs.load(path, column, digest, targets)
              for column, (path, (_, digest)) in enumerate(zip(paths, SOURCES), 1)]
     windows = [(c, p-200, max(p+len(a[0]), q+len(b[0]))+199)
-               for (c, p, q), a, b in zip(pairs.PAIRS, *focal)]
+               for (c, p, q), a, b in zip(targets, *focal)]
     regions = [f'{c}:{start}-{end}' for c, start, end in windows]
     helper = Path(__file__).resolve().parents[2] / 'tools/cluster.sh'
     command = f'{pairs.SAMTOOLS} faidx {pairs.FASTA} ' + ' '.join(regions)
@@ -155,7 +157,7 @@ def compare(cache):
             raise ValueError(region)
         core = [[r for r in rows if r.end >= start+200 and r.pos <= end-200]
                 for rows in groups]
-        results.append(dict(region=region, positions=pairs.PAIRS[i][1:],
+        results.append(dict(region=region, positions=targets[i][1:],
                             gt=[side[i][2] for side in focal],
                             reference_sha256=hashlib.sha256(seq.encode()).hexdigest(),
                             core=evaluate(seq[200:-200], start+200, core),
@@ -164,4 +166,10 @@ def compare(cache):
 
 
 if __name__ == '__main__':
-    print(json.dumps(compare(sys.argv[1]), indent=2))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("cache")
+    parser.add_argument("--dosage-conflict", action="store_true",
+                        help="Check the chr16 dosage conflict alone")
+    args = parser.parse_args()
+    targets = [('chr16', 30749040, 30749040)] if args.dosage_conflict else pairs.PAIRS
+    print(json.dumps(compare(args.cache, targets), indent=2))
