@@ -7,7 +7,7 @@ import json
 import sys
 
 
-def scan(cache, tracks, territory):
+def scan(cache, tracks, territory, *, selected_rows=None):
     hashes = {}
 
     def lines(path):
@@ -35,6 +35,7 @@ def scan(cache, tracks, territory):
              ("HG002_GRCh38_CMRG_SV_v1.00.bed", "HG002_GRCh38_v5.0q_stvar.benchmark.bed")]
     genes = intervals(territory)
     rows = []
+    records = []
     sample = None
     for line in lines(cache / "HG002_GRCh38_CMRG_SV_v1.00.vcf.gz"):
         if line.startswith("#CHROM"):
@@ -63,6 +64,7 @@ def scan(cache, tracks, territory):
                      for m in masks)
         interior = any(a <= start - 2000 and end + 2000 <= b for a, b in genes[chrom])
         rows.append((chrom, start, end, length, masked, interior))
+        records.append((chrom, pos, ref, alt, gt, filt))
 
     hits = set()
     for name in ("GRCh38_AllTandemRepeats.bed.gz", "GRCh38_segdups.bed.gz"):
@@ -74,6 +76,8 @@ def scan(cache, tracks, territory):
                 hits.add(i)
         del track
 
+    if selected_rows is not None:
+        selected_rows.extend(records[i] for i in sorted(hits) if all(rows[i][4:]))
     counts = {}
     for low, high in [(50, 99), (100, 499), (500, 2000)]:
         group = [i for i, row in enumerate(rows) if low <= row[3] <= high]

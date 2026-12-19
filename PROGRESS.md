@@ -14,6 +14,9 @@ historical SSL study and its negative result. Maps to the Phase 0–5 plan in
 The [control feasibility screen](results/cmrg_control_preflight_20261219_run01/README.md)
 found 32, 27 and 6 rows at encoded placements in ascending size bins.
 The largest bin needs early review. No controls were selected.
+The [dosage comparison](results/cmrg_control_concordance_20261219_run01/README.md)
+found 60 of 65 rows with identical alleles and matching dosage, one
+dosage conflict on chr16 and four without identical representation.
 
 The [GIAB track audit](results/giab_v36_GRCh38_repeat_segdup_audit_20261206_run01/README.md)
 reproduced both reports byte for byte. All 1,403,470 tandem-repeat rows

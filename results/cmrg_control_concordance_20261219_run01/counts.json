@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "100-499": {
+      "no_identical_record": 1,
+      "same_dosage CMRG=. v5.0q=.": 26
+    },
+    "50-99": {
+      "different_dosage CMRG=. v5.0q=.": 1,
+      "no_identical_record": 2,
+      "same_dosage CMRG=. v5.0q=.": 29
+    },
+    "500-2000": {
+      "no_identical_record": 1,
+      "same_dosage CMRG=. v5.0q=.": 5
+    }
+  },
+  "rows": 65,
+  "v5_sha256": "d66b2d2496ff5418763813d3195599007dbff950514d10e5bc27b6c8b76e34b8"
+}
