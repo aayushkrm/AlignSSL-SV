@@ -19,7 +19,9 @@ found 60 of 65 rows with identical alleles and matching dosage, one
 dosage conflict on chr16 and four without identical representation.
 All eight REF fields in the [four nearby pairs](results/cmrg_control_concordance_20261219_run01/nearby.json)
 matched GRCh38. All four single-record alternate sequences differed across
-releases. Multi-record haplotypes remain unresolved.
+releases. The [multi-record comparison](results/cmrg_control_haplotypes_20261219_run01/README.md)
+found no identical deletion columns in either window. Reference fill
+limits interpretation. Keep these cases unresolved for control selection.
 
 The [GIAB track audit](results/giab_v36_GRCh38_repeat_segdup_audit_20261206_run01/README.md)
 reproduced both reports byte for byte. All 1,403,470 tandem-repeat rows

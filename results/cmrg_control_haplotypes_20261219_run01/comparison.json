@@ -1,0 +1,320 @@
+[
+  {
+    "region": "chr14:105149668-105150212",
+    "positions": [
+      105149868,
+      105149961
+    ],
+    "gt": [
+      "1|0",
+      "1|0"
+    ],
+    "reference_sha256": "26f08678a7a4ff78b5b701ea65f8f9c030758d97dd4c4f59f462d2c41ee9f0d0",
+    "core": {
+      "positions": [
+        [
+          105149868
+        ],
+        [
+          105149944,
+          105149948,
+          105149949,
+          105149957,
+          105149961
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          52,
+          0
+        ],
+        [
+          52,
+          0
+        ]
+      ]
+    },
+    "padded": {
+      "positions": [
+        [
+          105149868
+        ],
+        [
+          105149944,
+          105149948,
+          105149949,
+          105149957,
+          105149961
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          52,
+          0
+        ],
+        [
+          52,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "region": "chr17:1128525-1129132",
+    "positions": [
+      1128725,
+      1128860
+    ],
+    "gt": [
+      "1|1",
+      "1|1"
+    ],
+    "reference_sha256": "abe481b1f1a956f3aeae4bdb8876b6d3ac1e006dc072af3762371325eecb9567",
+    "core": {
+      "positions": [
+        [
+          1128725
+        ],
+        [
+          1128860
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          72,
+          72
+        ],
+        [
+          72,
+          72
+        ]
+      ]
+    },
+    "padded": {
+      "positions": [
+        [
+          1128725
+        ],
+        [
+          1128860
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          72,
+          72
+        ],
+        [
+          72,
+          72
+        ]
+      ]
+    }
+  },
+  {
+    "region": "chr2:241765255-241767186",
+    "positions": [
+      241765455,
+      241765486
+    ],
+    "gt": [
+      "1|1",
+      "1|1"
+    ],
+    "reference_sha256": "4ee0dd10a2fefbb948300fbe811b20ecfc301f4c78551feb05aa583920bf6bc2",
+    "core": {
+      "positions": [
+        [
+          241765455
+        ],
+        [
+          241765486
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          1500,
+          1500
+        ],
+        [
+          1500,
+          1500
+        ]
+      ]
+    },
+    "padded": {
+      "positions": [
+        [
+          241765455
+        ],
+        [
+          241765486
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          1500,
+          1500
+        ],
+        [
+          1500,
+          1500
+        ]
+      ]
+    }
+  },
+  {
+    "region": "chr22:42634372-42635064",
+    "positions": [
+      42634572,
+      42634685
+    ],
+    "gt": [
+      "0|1",
+      "0|1"
+    ],
+    "reference_sha256": "45ee6fcfd92b904435db56b7888edae1074d7194a0c5202807c8e489c95fe66f",
+    "core": {
+      "positions": [
+        [
+          42634572
+        ],
+        [
+          42634620,
+          42634685,
+          42634864,
+          42634864
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          0,
+          179
+        ],
+        [
+          -4,
+          179
+        ]
+      ]
+    },
+    "padded": {
+      "positions": [
+        [
+          42634572
+        ],
+        [
+          42634620,
+          42634685,
+          42634864,
+          42634864
+        ]
+      ],
+      "same_diploid": false,
+      "matching_orders": [],
+      "equal_columns": [
+        [
+          false,
+          false
+        ],
+        [
+          false,
+          false
+        ]
+      ],
+      "net_deletion_bp": [
+        [
+          0,
+          179
+        ],
+        [
+          -4,
+          179
+        ]
+      ]
+    }
+  }
+]
