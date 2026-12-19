@@ -24,6 +24,10 @@ The [full preflight audit](results/cmrg_control_full_shifts_20261219_run01/READM
 found 64 rows that pass at every placement and 66 at any placement.
 Encoded cuts missed chr16 POS 89421265. Retain both context-sensitive
 rows as possible. These counts precede grouping and caller matching.
+The [local junction check](results/cmrg_local_junctions_20261219_run01/README.md)
+found no locally distinct exact 151-base read for 11 of 66 possible rows.
+All five concordant large candidates cleared this necessary check.
+Genome-wide competition and observed support remain open.
 The [dosage comparison](results/cmrg_control_concordance_20261219_run01/README.md)
 found 60 of 65 rows with identical alleles and matching dosage, one
 dosage conflict on chr16 and four without identical representation.
